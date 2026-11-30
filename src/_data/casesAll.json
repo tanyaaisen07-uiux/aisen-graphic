@@ -562,6 +562,11 @@
       "en": "culinary school",
       "es": "escuela de cocina",
       "ru": "кулинарная школа"
+    },
+    "listType": {
+      "ru": "Цифровой дизайн",
+      "en": "Digital Design",
+      "es": "Diseño digital"
     }
   },
   {
@@ -756,7 +761,12 @@
           "es": "Banner de escaparate 3:2"
         }
       }
-    ]
+    ],
+    "listType": {
+      "ru": "Айдентика",
+      "en": "Brand Identity",
+      "es": "Identidad de marca"
+    }
   },
   {
     "slug": "jewelry-visuals",
@@ -858,7 +868,12 @@
           "es": "El anillo antes y después: el fondo pasa a seda y pedestal de piedra"
         }
       }
-    ]
+    ],
+    "listType": {
+      "ru": "Арт-дирекшн",
+      "en": "Art Direction",
+      "es": "Dirección de arte"
+    }
   },
   {
     "slug": "design-smile",
@@ -989,7 +1004,12 @@
           "es": "Merchandising: camiseta, acreditación, tarjetas, chapas"
         }
       }
-    ]
+    ],
+    "listType": {
+      "ru": "Визуальная айдентика",
+      "en": "Visual Identity",
+      "es": "Identidad visual"
+    }
   },
   {
     "slug": "fabulous-teo",
@@ -1146,6 +1166,11 @@
           }
         ]
       }
-    ]
+    ],
+    "listType": {
+      "ru": "Реклама",
+      "en": "Advertising",
+      "es": "Publicidad"
+    }
   }
 ]

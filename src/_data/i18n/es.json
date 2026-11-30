@@ -33,6 +33,7 @@
   "nameChanged": "Nombre del cliente cambiado por confidencialidad",
   "links": {
     "openCase": "Ver caso",
+    "viewProject": "Ver proyecto",
     "site": "Ver la web ↗",
     "behance": "En Behance ↗",
     "allWork": "[ Ver todos los proyectos ]",

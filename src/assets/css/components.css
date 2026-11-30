@@ -655,44 +655,67 @@ body, .site-header, .section--dark, .contact-band, .site-footer { transition: ba
    название сдвигается, а рядом с годом всплывает крупное превью кейса. */
 .hero__top { grid-template-columns: minmax(0, 1fr); }
 .elist { counter-reset: project; border-top: 1px solid var(--color-rule-soft); }
-.elist__item { counter-increment: project; border-bottom: 1px solid var(--color-rule-soft); transition: opacity var(--dur-base) var(--ease-out); }
+.elist__item { counter-increment: project; border-bottom: 1px solid var(--color-rule-soft); transition: opacity 0.3s var(--ease-out); }
 .elist__row {
-  display: grid; grid-template-columns: 4rem minmax(0, 1fr) minmax(8rem, 15rem) 4rem; align-items: baseline;
+  display: grid; grid-template-columns: 4rem minmax(0, 1fr) minmax(9rem, 15rem) 4rem; align-items: baseline;
   column-gap: var(--space-5); padding: clamp(1.75rem, 1rem + 2.4vw, 3.25rem) 0;
   color: var(--color-ink); text-decoration: none;
 }
 .elist__num::before { content: counter(project, decimal-leading-zero); }
-.elist__num, .elist__meta, .elist__year { font-size: var(--fs-micro); color: var(--color-ink-soft); letter-spacing: 0.04em; }
-.elist__meta { text-transform: uppercase; }
+.elist__num, .elist__meta, .elist__year { font-size: var(--fs-micro); color: var(--color-ink-soft); letter-spacing: 0.04em; transition: color 0.3s var(--ease-out); }
+.elist__meta { display: flex; flex-direction: column; gap: 0.35rem; text-transform: uppercase; }
 .elist__year { text-align: right; }
 .elist__title {
   font-family: var(--font-display); font-weight: 400; letter-spacing: -0.02em; line-height: 1.02;
   font-size: clamp(2.5rem, 1.3rem + 5.2vw, 6rem);
   transition: transform 0.5s var(--ease-out);
 }
-.elist__ext { font-size: 0.4em; vertical-align: top; color: var(--color-ink-soft); }
-@media (hover: hover) and (pointer: fine) {
-  .elist:hover .elist__item:not(:hover) { opacity: 0.32; }
-  .elist__row:hover .elist__title, .elist__row:focus-visible .elist__title { transform: translateX(1rem); }
-}
+/* «Смотреть проект ↗» занимает место заранее, поэтому ничего не прыгает */
+.elist__view { color: var(--accent-text); opacity: 0; transform: translateY(4px); transition: opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out); }
 .elist__row:focus-visible { outline: 1px solid var(--color-ink); outline-offset: -1px; }
+.elist__item.is-active .elist__num { color: var(--accent-text); }
+.elist__item.is-active .elist__meta, .elist__item.is-active .elist__year { color: var(--color-ink); }
+.elist__item.is-active .elist__view { opacity: 1; transform: none; }
+@media (hover: hover) and (pointer: fine) {
+  .elist[data-has-active] .elist__item:not(.is-active) { opacity: 0.4; }
+  .elist__item.is-active .elist__title { transform: translateX(1rem); }
+  .elist__inline { display: none; }
+}
+
+/* Плавающее превью. Позицию и наклон двигает elist.js, появление и шторку делают CSS и WAAPI */
+.elist-preview {
+  position: fixed; left: 0; top: 0; z-index: 9000; width: 320px; height: 200px; pointer-events: none;
+  will-change: transform;
+}
+.elist-preview__in {
+  position: relative; width: 100%; height: 100%; border-radius: var(--radius-md); overflow: hidden; background: var(--paper);
+  opacity: 0; transform: scale(0.96);
+  transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.elist-preview.is-on .elist-preview__in { opacity: 1; transform: none; }
+.elist-preview__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; will-change: clip-path, transform; }
+@media (hover: none), (pointer: coarse) { .elist-preview { display: none; } }
+
+/* Телефон и планшет: список столбцом, по касанию превью раскрывается внутри строки */
 @media (max-width: 720px) {
   .elist__row { grid-template-columns: 2.25rem minmax(0, 1fr) auto; row-gap: var(--space-2); }
   .elist__meta { grid-column: 2; grid-row: 2; }
+  .elist__view { display: none; }
   .elist__year { grid-column: 3; grid-row: 1; }
   .elist__title { font-size: clamp(2.25rem, 1.5rem + 4vw, 3rem); }
 }
-/* Плавающее превью: следует за курсором, двигается JS (elist.js) */
-.elist-preview {
-  position: fixed; left: 0; top: 0; z-index: 9000; width: 320px; height: 200px; pointer-events: none;
-  border-radius: var(--radius-md); overflow: hidden; background: var(--paper);
-  opacity: 0; transition: opacity 0.35s var(--ease-out); will-change: transform, opacity;
+@media (hover: none), (pointer: coarse) {
+  .elist__inline { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 0.4s var(--ease-out), opacity 0.3s var(--ease-out); }
+  .elist__item.is-open .elist__inline { grid-template-rows: 1fr; opacity: 1; }
+  .elist__inline-in { overflow: hidden; min-height: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+  .elist__item.is-open .elist__inline-in { padding-bottom: var(--space-5); }
+  .elist__inline-img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius-md); background: var(--paper); display: block; }
+  .elist__go { align-self: flex-start; padding: 0.65rem 0; color: var(--accent-text); text-transform: uppercase; letter-spacing: 0.04em; text-decoration: none; }
+  .elist__item.is-open .elist__num { color: var(--accent-text); }
 }
-.elist-preview.is-on { opacity: 1; }
-.elist-preview img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.08); transition: transform 0.6s var(--ease-out); }
-.elist-preview.is-on img { transform: scale(1); }
-@media (hover: none), (pointer: coarse) { .elist-preview { display: none; } }
-@media (prefers-reduced-motion: reduce) { .elist__title, .elist-preview img { transition: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .elist__title, .elist__item, .elist__view, .elist-preview__in, .elist__inline { transition: none; }
+}
 
 /* ---------- Инструменты компактнее: меньше отступы и шрифт ---------- */
 .tools__row { padding: var(--space-3) 0; }

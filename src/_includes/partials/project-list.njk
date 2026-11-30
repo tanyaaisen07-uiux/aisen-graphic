@@ -2,15 +2,26 @@
 <ul class="elist" role="list" data-elist{% if filterable %} data-grid{% endif %}>
   {%- for item in cases %}
   {%- set href = ("/" + site.seg[lang] + "/work/" + item.slug + "/") if item.hasCase else item.live %}
+  {%- set kind %}{% if item.listType %}{{ item.listType[lang] }}{% else %}{% for c in (item.metaKeys or item.categories) %}{{ t.catMeta[c] }}{% if not loop.last %} · {% endif %}{% endfor %}{% endif %}{% endset %}
   <li class="elist__item" data-card data-categories="{{ item.categories | join(' ') }}">
     <a class="elist__row" href="{{ href }}"{% if not item.hasCase %} target="_blank" rel="noopener"{% endif %}
-       data-cursor-size="24" data-preview="{{ item.cover | url }}" data-preview-pos="{{ item.coverPos }}"
+       data-preview="{{ item.cover | url }}" data-preview-pos="{{ item.coverPos }}" data-cursor-size="24"
        data-track="{{ 'project_open' if item.hasCase else 'live_demo_open' }}" data-track-label="{{ item.slug }}">
       <span class="elist__num mono mono--plain" aria-hidden="true"></span>
-      <span class="elist__title">{{ item.title }}{% if not item.hasCase %}<span class="elist__ext" aria-hidden="true"> ↗</span>{% endif %}</span>
-      <span class="elist__meta mono mono--plain">{% for c in (item.metaKeys or item.categories) %}{{ t.catMeta[c] }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
+      <span class="elist__title">{{ item.title }}</span>
+      <span class="elist__meta mono mono--plain">
+        <span class="elist__cat">{{ kind }}</span>
+        <span class="elist__view" aria-hidden="true">{{ t.links.viewProject }} ↗</span>
+      </span>
       <span class="elist__year mono mono--plain">{{ item.year }}</span>
     </a>
+    {#- Только для касаний: превью раскрывается внутри строки, переход на проект отдельной ссылкой -#}
+    <div class="elist__inline" aria-hidden="true">
+      <div class="elist__inline-in">
+        <img class="elist__inline-img" src="{{ item.cover }}" alt="" loading="lazy" decoding="async" width="1600" height="1000" style="object-position: {{ item.coverPos }}">
+        <a class="elist__go mono mono--plain" href="{{ href }}"{% if not item.hasCase %} target="_blank" rel="noopener"{% endif %} tabindex="-1">{{ t.links.viewProject }} ↗</a>
+      </div>
+    </div>
   </li>
   {%- endfor %}
 </ul>
