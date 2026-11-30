@@ -1026,77 +1026,111 @@
         "label": "Кейс · Реклама",
         "platform": "Meta Ads, сайт",
         "role": "Концепты, креативы, адаптация форматов",
-        "lead": "Тестовые креативы для приложения утренних привычек в двух форматах: баннер для сайта 16:9 и сторис 9:16. Героем стал кот Тэо.",
+        "lead": "Реклама приложения для утренних привычек строится на одной шутке: у кота распорядок лучше, чем у нас. Два концепта, три формата, анимированная версия для ленты.",
         "decisions": [
           {
-            "title": "Идея",
-            "text": "Один крупный кадр и короткое обещание: «Even Teo stretches every morning»."
+            "title": "Инсайт",
+            "text": "Привычки пугают, потому что звучат как обязанность. Кот делает то же самое и не чувствует вины, поэтому «украсть его рутину» звучит легко."
+          },
+          {
+            "title": "Концепт 1: сравнение",
+            "text": "Три кадра Тэо с галочками против «моей рутины» с крестиками. Заголовок говорит от первого лица, кнопка «Steal his routine» продолжает шутку."
+          },
+          {
+            "title": "Концепт 2: один кадр",
+            "text": "Крупная фотография и короткое обещание «2 minutes is enough to start». Для баннера и Stories."
+          },
+          {
+            "title": "Движение",
+            "text": "Для ленты сделала анимацию: сначала заголовок, потом привычки Тэо по одной, затем «моя рутина» и кнопка. Читается за пять секунд без звука."
           },
           {
             "title": "Цвет",
             "text": "Кнопка и акценты в голубом Glacier #7FB5C5, он перекликается с изголовьем кровати на фото."
-          },
-          {
-            "title": "Форматы",
-            "text": "Баннер 1920×1080 и сторис 1080×1920. Заголовок и кнопка читаются в обоих форматах."
           }
         ],
-        "mediaLabel": "Форматы",
-        "mediaLead": "Один сюжет в двух форматах: горизонтальный баннер для сайта и вертикальные Stories. Сетка, шрифт и кнопка остаются теми же, меняется только композиция."
+        "mediaLabel": "Концепты и форматы",
+        "mediaLead": "Первый концепт сравнивает рутину кота и человека, второй держится на одном крупном кадре и коротком обещании. Тот же сюжет адаптирован под ленту, баннер и Stories."
       },
       "en": {
         "label": "Case · Advertising",
         "platform": "Meta Ads, website",
         "role": "Concepts, creatives, format adaptation",
-        "lead": "Test ad creatives for a morning-habits app in two formats: a 16:9 web banner and 9:16 Stories. The hero is Teo the cat.",
+        "lead": "An ad for a morning-habits app built on one joke: the cat has a better routine than we do. Two concepts, three formats and an animated version for the feed.",
         "decisions": [
           {
-            "title": "Idea",
-            "text": "One large photo and a short promise: \"Even Teo stretches every morning\"."
+            "title": "Insight",
+            "text": "Habits feel heavy because they sound like duties. The cat does the same things without guilt, so \"steal his routine\" sounds easy."
+          },
+          {
+            "title": "Concept 1: comparison",
+            "text": "Three photos of Teo with check marks against \"my routine\" with crosses. The headline is in the first person and the \"Steal his routine\" button continues the joke."
+          },
+          {
+            "title": "Concept 2: one frame",
+            "text": "A large photo and a short promise, \"2 minutes is enough to start\". Used for the banner and Stories."
+          },
+          {
+            "title": "Motion",
+            "text": "For the feed I animated it: headline first, then Teo's habits one by one, then \"my routine\" and the button. It reads in five seconds with no sound."
           },
           {
             "title": "Color",
             "text": "The button and accents use the light blue Glacier #7FB5C5, which echoes the headboard in the photo."
-          },
-          {
-            "title": "Formats",
-            "text": "A 1920×1080 banner and 1080×1920 Stories. The headline and button stay readable in both."
           }
         ],
-        "mediaLabel": "Formats",
-        "mediaLead": "One idea in two formats: a landscape banner for the web and vertical Stories. The grid, type and button stay the same; only the composition changes."
+        "mediaLabel": "Concepts and formats",
+        "mediaLead": "The first concept compares the cat's routine with a human one; the second rests on one large photo and a short promise. The same story is adapted for the feed, the banner and Stories."
       },
       "es": {
         "label": "Caso · Publicidad",
         "platform": "Meta Ads, web",
         "role": "Conceptos, creatividades, adaptación de formatos",
-        "lead": "Creatividades de prueba para una app de hábitos matutinos en dos formatos: banner web 16:9 y Stories 9:16. El protagonista es el gato Teo.",
+        "lead": "Un anuncio de una app de hábitos matutinos basado en una broma: el gato tiene mejor rutina que nosotros. Dos conceptos, tres formatos y una versión animada para el feed.",
         "decisions": [
           {
-            "title": "Idea",
-            "text": "Una foto grande y una promesa corta: \"Even Teo stretches every morning\"."
+            "title": "Insight",
+            "text": "Los hábitos pesan porque suenan a obligación. El gato hace lo mismo sin culpa, así que \"robar su rutina\" suena fácil."
+          },
+          {
+            "title": "Concepto 1: comparación",
+            "text": "Tres fotos de Teo con checks frente a \"mi rutina\" con cruces. El titular va en primera persona y el botón \"Steal his routine\" sigue la broma."
+          },
+          {
+            "title": "Concepto 2: un solo plano",
+            "text": "Una foto grande y una promesa corta, \"2 minutes is enough to start\". Para el banner y Stories."
+          },
+          {
+            "title": "Movimiento",
+            "text": "Para el feed la animé: primero el titular, luego los hábitos de Teo uno a uno, después \"mi rutina\" y el botón. Se lee en cinco segundos sin sonido."
           },
           {
             "title": "Color",
             "text": "El botón y los acentos usan el azul claro Glacier #7FB5C5, que enlaza con el cabecero de la foto."
-          },
-          {
-            "title": "Formatos",
-            "text": "Un banner 1920×1080 y Stories 1080×1920. El titular y el botón se leen bien en ambos."
           }
         ],
-        "mediaLabel": "Formatos",
-        "mediaLead": "Una idea en dos formatos: banner horizontal para la web y Stories verticales. La retícula, la tipografía y el botón se mantienen; solo cambia la composición."
+        "mediaLabel": "Conceptos y formatos",
+        "mediaLead": "El primer concepto compara la rutina del gato con la humana; el segundo se apoya en una foto grande y una promesa corta. La misma historia se adapta al feed, al banner y a Stories."
       }
     },
     "media": [
       {
+        "src": "/assets/img/teo/ad1-animated.mp4",
+        "poster": "/assets/img/teo/ad1-poster.webp",
+        "ratio": "1 / 1",
+        "caption": {
+          "ru": "Лента 1080×1080: привычки Тэо появляются по очереди, потом «моя рутина»",
+          "en": "Feed 1080×1080: Teo's habits appear one by one, then \"my routine\"",
+          "es": "Feed 1080×1080: los hábitos de Teo aparecen uno a uno y luego \"mi rutina\""
+        }
+      },
+      {
         "src": "/assets/img/teo/ad2-1920x1080.webp",
         "ratio": "16 / 9",
         "caption": {
-          "ru": "Горизонтальный формат 1920×1080",
-          "en": "Landscape, 1920×1080",
-          "es": "Horizontal, 1920×1080"
+          "ru": "Баннер для сайта 1920×1080",
+          "en": "Web banner 1920×1080",
+          "es": "Banner web 1920×1080"
         }
       },
       {
@@ -1105,9 +1139,9 @@
             "src": "/assets/img/teo/ad2-1080x1920.webp",
             "ratio": "9 / 16",
             "caption": {
-              "ru": "Stories, 1080×1920",
-              "en": "Stories, 1080×1920",
-              "es": "Stories, 1080×1920"
+              "ru": "Stories 1080×1920",
+              "en": "Stories 1080×1920",
+              "es": "Stories 1080×1920"
             }
           }
         ]
