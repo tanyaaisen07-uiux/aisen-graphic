@@ -140,17 +140,18 @@
       {
         "key": "visual",
         "title": "Graphics",
-        "lead": "Visuals for advertising and print: from the idea and AI options to finished layouts in every format needed.",
+        "lead": "Visual communication for brands and e-commerce: from the ad idea to finished materials for digital platforms and print.",
         "items": [
           "Ad creatives and banners",
-          "Adaptation for Meta, Stories and web",
+          "Product cards and infographics",
+          "Product galleries for Kaspi, Wildberries and Ozon",
+          "Adaptation for Meta, Stories and websites",
           "Posters and print layouts",
           "Retouching and AI compositing",
-          "Packaging and dielines",
-          "Social media graphics"
+          "Packaging and dielines"
         ],
         "projects": [
-          "fabulous-teo",
+          "marketplace-visuals",
           "jewelry-visuals",
           "kun"
         ]

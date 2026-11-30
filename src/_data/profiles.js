@@ -69,22 +69,22 @@ export default {
     }
   },
   graphic: {
-    cases: ["kun", "jewelry-visuals", "fabulous-teo", "design-smile", "art-cook"],
+    cases: ["kun", "jewelry-visuals", "lumia", "marketplace-visuals", "design-smile", "art-cook"],
     tab: "visual",
     tabs: ["visual", "brand"],
     caps: [0, 5, 6],
     copy: {
       en: {
         role: "Graphic Designer",
-        intro: "Brand identity, packaging, posters and ad creatives in several formats, plus product retouching. I generate options with AI and finish them by hand in Figma and Photoshop."
+        intro: "Brand identity, packaging, ad creatives and e-commerce visuals. I build graphic systems for brands and product galleries for marketplaces. I use AI to explore ideas and finish the final design by hand in Figma and Photoshop."
       },
       es: {
         role: "Diseñadora gráfica",
-        intro: "Identidad de marca, packaging, pósteres y creatividades publicitarias en varios formatos, además de retoque de producto. Genero opciones con IA y las termino a mano en Figma y Photoshop."
+        intro: "Identidad de marca, packaging, creatividades publicitarias y visuales para e-commerce. Creo sistemas gráficos para marcas y galerías de producto para marketplaces. Uso la IA para buscar ideas y termino el diseño final a mano en Figma y Photoshop."
       },
       ru: {
         role: "Графический дизайнер",
-        intro: "Айдентика, упаковка, постеры и рекламные креативы в разных форматах, плюс предметная ретушь. Генерирую варианты с AI и довожу вручную в Figma и Photoshop."
+        intro: "Айдентика, упаковка, рекламные креативы и визуал для e-commerce. Создаю графические системы для брендов и товарные галереи для маркетплейсов. Использую AI для поиска идей и довожу финальный дизайн вручную в Figma и Photoshop."
       }
     }
   }

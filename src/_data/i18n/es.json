@@ -140,17 +140,18 @@
       {
         "key": "visual",
         "title": "Gráfica",
-        "lead": "Visuales para publicidad e impresión: de la idea y las opciones con IA a maquetas finales en todos los formatos necesarios.",
+        "lead": "Comunicación visual para marcas y e-commerce: de la idea publicitaria a los materiales finales para plataformas digitales e impresión.",
         "items": [
           "Creatividades y banners",
-          "Adaptación a Meta, Stories y web",
+          "Fichas de producto e infografía",
+          "Galerías de producto para Kaspi, Wildberries y Ozon",
+          "Adaptación a Meta, Stories y webs",
           "Pósteres y maquetas de impresión",
           "Retoque y composición con IA",
-          "Packaging y troqueles",
-          "Gráficos para redes sociales"
+          "Packaging y troqueles"
         ],
         "projects": [
-          "fabulous-teo",
+          "marketplace-visuals",
           "jewelry-visuals",
           "kun"
         ]

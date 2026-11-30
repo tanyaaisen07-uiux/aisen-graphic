@@ -980,6 +980,218 @@
     }
   },
   {
+    "slug": "marketplace-visuals",
+    "title": "Marketplace Visuals",
+    "categories": [
+      "visual"
+    ],
+    "year": 2026,
+    "type": "concept",
+    "nameChanged": false,
+    "hasCase": true,
+    "cover": "/assets/img/covers/marketplace.webp",
+    "coverPos": "center",
+    "sites": [
+      "main",
+      "ru"
+    ],
+    "order": {
+      "main": 9,
+      "ru": 4
+    },
+    "summary": {
+      "ru": "Карточки товаров и инфографика для Kaspi, Wildberries и Ozon.",
+      "en": "Product cards and infographics for Kaspi, Wildberries and Ozon.",
+      "es": "Fichas de producto e infografías para Kaspi, Wildberries y Ozon."
+    },
+    "tagline": {
+      "ru": "карточки для маркетплейсов",
+      "en": "marketplace product cards",
+      "es": "fichas para marketplaces"
+    },
+    "listType": {
+      "ru": "Карточки товаров",
+      "en": "Product Cards",
+      "es": "Fichas de producto"
+    },
+    "case": {
+      "ru": {
+        "label": "Кейс · Графика · E-commerce",
+        "platform": "Kaspi, Wildberries, Ozon",
+        "role": "Арт-дирекшн, инфографика, вёрстка галереи",
+        "lead": "Карточки товаров для маркетплейсов: из фото поставщика или генерации в готовую галерею, которая объясняет пользу товара за пару секунд. Косметика SOLA и термобутылка TIDE: концепты, фото сгенерированы в Recraft, вёрстка и инфографика сделаны вручную.",
+        "mediaLabel": "От фото до галереи",
+        "mediaLead": "Было и стало, своя подача для каждой категории и полная галерея одного товара из 6 слайдов.",
+        "decisions": [
+          {
+            "title": "Было и стало",
+            "text": "Фото поставщика превращается в карточку: заголовок, ключевые преимущества и инфографика под требования площадки."
+          },
+          {
+            "title": "Подача под категорию",
+            "text": "Косметика в тёплой журнальной стилистике с антиквой, товары для дома в чистой технической подаче с крупными цифрами."
+          },
+          {
+            "title": "Полная галерея",
+            "text": "Шесть слайдов одного товара: главный, состав, эффект, текстура, для кого и как применять. Каждый кадр отвечает на свой вопрос покупателя."
+          }
+        ]
+      },
+      "en": {
+        "label": "Case · Graphics · E-commerce",
+        "platform": "Kaspi, Wildberries, Ozon",
+        "role": "Art direction, infographics, gallery layout",
+        "lead": "Product cards for marketplaces: from a supplier photo or a generated image to a finished gallery that explains the product in seconds. SOLA skincare and the TIDE tumbler are concepts: photos generated in Recraft, layout and infographics done by hand.",
+        "mediaLabel": "From photo to gallery",
+        "mediaLead": "Before and after, a look for each category and a full six-slide gallery for one product.",
+        "decisions": [
+          {
+            "title": "Before and after",
+            "text": "A supplier photo becomes a card: headline, key benefits and infographics that follow the marketplace rules."
+          },
+          {
+            "title": "A look per category",
+            "text": "Skincare in a warm editorial style with a serif, home goods in a clean technical style with large numbers."
+          },
+          {
+            "title": "Full gallery",
+            "text": "Six slides for one product: main, ingredients, effect, texture, who it is for and how to use it. Each image answers one buyer question."
+          }
+        ]
+      },
+      "es": {
+        "label": "Caso · Gráfica · E-commerce",
+        "platform": "Kaspi, Wildberries, Ozon",
+        "role": "Dirección de arte, infografía, maquetación de la galería",
+        "lead": "Fichas de producto para marketplaces: de la foto del proveedor o una imagen generada a una galería que explica el producto en segundos. SOLA (cosmética) y TIDE (termo) son conceptos: fotos generadas en Recraft, maquetación e infografía hechas a mano.",
+        "mediaLabel": "De la foto a la galería",
+        "mediaLead": "Antes y después, un estilo para cada categoría y una galería completa de seis imágenes de un producto.",
+        "decisions": [
+          {
+            "title": "Antes y después",
+            "text": "La foto del proveedor se convierte en ficha: titular, beneficios clave e infografía según las normas del marketplace."
+          },
+          {
+            "title": "Estilo por categoría",
+            "text": "Cosmética con un estilo editorial cálido y serif; hogar con un estilo técnico y limpio, con cifras grandes."
+          },
+          {
+            "title": "Galería completa",
+            "text": "Seis imágenes de un producto: principal, ingredientes, efecto, textura, para quién es y cómo se usa. Cada imagen responde a una pregunta del comprador."
+          }
+        ]
+      }
+    },
+    "media": [
+      {
+        "group": [
+          {
+            "src": "/assets/img/marketplace/before.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "Было: фото поставщика",
+              "en": "Before: supplier photo",
+              "es": "Antes: foto del proveedor"
+            }
+          },
+          {
+            "src": "/assets/img/marketplace/after.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "Стало: карточка с инфографикой",
+              "en": "After: card with infographics",
+              "es": "Después: ficha con infografía"
+            }
+          }
+        ]
+      },
+      {
+        "group": [
+          {
+            "src": "/assets/img/marketplace/sola-main.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "Косметика: SOLA, концепт",
+              "en": "Skincare: SOLA, concept",
+              "es": "Cosmética: SOLA, concepto"
+            }
+          },
+          {
+            "src": "/assets/img/marketplace/tide-main.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "Товары для дома: TIDE, концепт",
+              "en": "Home goods: TIDE, concept",
+              "es": "Hogar: TIDE, concepto"
+            }
+          }
+        ]
+      },
+      {
+        "group": [
+          {
+            "src": "/assets/img/marketplace/sola-1.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "01 Главный",
+              "en": "01 Main",
+              "es": "01 Principal"
+            }
+          },
+          {
+            "src": "/assets/img/marketplace/sola-2.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "02 Состав",
+              "en": "02 Ingredients",
+              "es": "02 Ingredientes"
+            }
+          },
+          {
+            "src": "/assets/img/marketplace/sola-3.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "03 Эффект",
+              "en": "03 Effect",
+              "es": "03 Efecto"
+            }
+          }
+        ]
+      },
+      {
+        "group": [
+          {
+            "src": "/assets/img/marketplace/sola-4.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "04 Текстура",
+              "en": "04 Texture",
+              "es": "04 Textura"
+            }
+          },
+          {
+            "src": "/assets/img/marketplace/sola-5.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "05 Для кого",
+              "en": "05 Who it is for",
+              "es": "05 Para quién"
+            }
+          },
+          {
+            "src": "/assets/img/marketplace/sola-6.webp",
+            "ratio": "3 / 4",
+            "caption": {
+              "ru": "06 Применение",
+              "en": "06 How to use",
+              "es": "06 Modo de uso"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "design-smile",
     "title": "Design Smile",
     "categories": [
