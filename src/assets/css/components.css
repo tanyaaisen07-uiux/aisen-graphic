@@ -422,7 +422,7 @@ body.menu-open .logo { transform: none !important; }
 .filter[aria-pressed="true"] { background: var(--graphite); border-color: var(--graphite); color: var(--milk); }
 .filter__n { font-weight: 400; font-size: var(--fs-micro); opacity: 0.75; }
 .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-9) var(--space-6); padding-bottom: var(--section-gap); }
-.card.is-hidden { display: none; }
+.card.is-hidden, .elist__item.is-hidden { display: none; }
 @media (max-width: 860px) { .work-grid { grid-template-columns: 1fr; gap: var(--space-8); } }
 
 /* ---------- Кейс ---------- */
@@ -654,42 +654,45 @@ body, .site-header, .section--dark, .contact-band, .site-footer { transition: ba
    Название * контекст слева, год справа. При наведении строка подчёркивается,
    название сдвигается, а рядом с годом всплывает крупное превью кейса. */
 .hero__top { grid-template-columns: minmax(0, 1fr); }
-.plist { border-top: 1px solid var(--color-rule); }
-.plist li { position: relative; }
-.plist li:hover { z-index: 2; }
-.plist__row {
-  position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-5);
-  padding: 1.1rem 0; border-bottom: 1px solid var(--color-rule-soft);
+.elist { counter-reset: project; border-top: 1px solid var(--color-rule-soft); }
+.elist__item { counter-increment: project; border-bottom: 1px solid var(--color-rule-soft); transition: opacity var(--dur-base) var(--ease-out); }
+.elist__row {
+  display: grid; grid-template-columns: 4rem minmax(0, 1fr) minmax(8rem, 15rem) 4rem; align-items: baseline;
+  column-gap: var(--space-5); padding: clamp(1.75rem, 1rem + 2.4vw, 3.25rem) 0;
   color: var(--color-ink); text-decoration: none;
-  font-size: clamp(1.35rem, 1rem + 1.3vw, 2.1rem); line-height: 1.2;
-  transition: border-color var(--dur-fast);
 }
-.plist__title { transition: transform var(--dur-base) var(--ease-out); }
-.plist__sep { margin-inline: 0.6em; color: var(--color-ink-soft); font-size: 0.75em; }
-.plist__ctx { color: var(--color-ink-soft); transition: color var(--dur-fast); }
-.plist__year { font-size: 0.7em; color: var(--color-ink-soft); }
-.plist__thumb {
-  position: absolute; right: 6rem; top: 50%; width: clamp(11rem, 17vw, 16rem); aspect-ratio: 4 / 3;
+.elist__num::before { content: counter(project, decimal-leading-zero); }
+.elist__num, .elist__meta, .elist__year { font-size: var(--fs-micro); color: var(--color-ink-soft); letter-spacing: 0.04em; }
+.elist__meta { text-transform: uppercase; }
+.elist__year { text-align: right; }
+.elist__title {
+  font-family: var(--font-display); font-weight: 400; letter-spacing: -0.02em; line-height: 1.02;
+  font-size: clamp(2.5rem, 1.3rem + 5.2vw, 6rem);
+  transition: transform 0.5s var(--ease-out);
+}
+.elist__ext { font-size: 0.4em; vertical-align: top; color: var(--color-ink-soft); }
+@media (hover: hover) and (pointer: fine) {
+  .elist:hover .elist__item:not(:hover) { opacity: 0.32; }
+  .elist__row:hover .elist__title, .elist__row:focus-visible .elist__title { transform: translateX(1rem); }
+}
+.elist__row:focus-visible { outline: 1px solid var(--color-ink); outline-offset: -1px; }
+@media (max-width: 720px) {
+  .elist__row { grid-template-columns: 2.25rem minmax(0, 1fr) auto; row-gap: var(--space-2); }
+  .elist__meta { grid-column: 2; grid-row: 2; }
+  .elist__year { grid-column: 3; grid-row: 1; }
+  .elist__title { font-size: clamp(2.25rem, 1.5rem + 4vw, 3rem); }
+}
+/* Плавающее превью: следует за курсором, двигается JS (elist.js) */
+.elist-preview {
+  position: fixed; left: 0; top: 0; z-index: 9000; width: 320px; height: 200px; pointer-events: none;
   border-radius: var(--radius-md); overflow: hidden; background: var(--paper);
-  box-shadow: 0 18px 40px -18px rgba(21, 25, 23, 0.45);
-  opacity: 0; transform: translateY(-40%) scale(0.85) rotate(-3deg); pointer-events: none;
-  transition: opacity var(--dur-base) var(--ease-out), transform 0.45s var(--ease-out);
+  opacity: 0; transition: opacity 0.35s var(--ease-out); will-change: transform, opacity;
 }
-.plist__thumb img { width: 100%; height: 100%; object-fit: cover; }
-.plist__row:hover, .plist__row:focus-visible { border-bottom-color: var(--color-ink); color: var(--color-ink); }
-.plist__row:hover .plist__title, .plist__row:focus-visible .plist__title { transform: translateX(0.75rem); }
-.plist__row:hover .plist__ctx, .plist__row:focus-visible .plist__ctx { color: var(--color-ink); }
-.plist__row:hover .plist__thumb, .plist__row:focus-visible .plist__thumb { opacity: 1; transform: translateY(-50%) scale(1) rotate(-2deg); }
-.plist__row:hover .plist__year { color: var(--color-ink); }
-/* Телефон и планшет без наведения: превью всегда видно слева, как витрина */
-@media (hover: none), (max-width: 640px) {
-  .plist__row { grid-template-columns: 4.5rem minmax(0, 1fr) auto; gap: var(--space-4); }
-  .plist__thumb { position: static; order: -1; width: 4.5rem; aspect-ratio: 1; opacity: 1; transform: none; box-shadow: none; }
-  .plist__ctx { display: block; font-size: 0.65em; margin-top: 0.2rem; }
-  .plist__sep { display: none; }
-  .plist__row:hover .plist__title { transform: none; }
-}
-@media (prefers-reduced-motion: reduce) { .plist__thumb, .plist__title { transition: none; } }
+.elist-preview.is-on { opacity: 1; }
+.elist-preview img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.08); transition: transform 0.6s var(--ease-out); }
+.elist-preview.is-on img { transform: scale(1); }
+@media (hover: none), (pointer: coarse) { .elist-preview { display: none; } }
+@media (prefers-reduced-motion: reduce) { .elist__title, .elist-preview img { transition: none; } }
 
 /* ---------- Инструменты компактнее: меньше отступы и шрифт ---------- */
 .tools__row { padding: var(--space-3) 0; }

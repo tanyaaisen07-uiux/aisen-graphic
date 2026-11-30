@@ -35,4 +35,5 @@
   // Сначала заголовки, потом ссылки: ссылка внутри заголовка получает свой размер последним.
   bind("h1, h2, .display, .hero__title", HEADING);
   bind("a, button, [role=button], .ba, summary, label", LINK);
+  bind("[data-cursor-size]", BASE); // строки списка проектов: круг остаётся маленьким, рядом плывёт превью
 })();

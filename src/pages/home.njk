@@ -69,20 +69,7 @@ eleventyComputed:
     <a class="mono link-plain" href="{{ home }}work/">{{ t.links.allWork }}</a>
   </header>
 
-  {#- Список проектов: название * контекст, год. При наведении рядом с годом появляется превью -#}
-  <ul class="plist" role="list">
-    {%- for item in cases %}
-    {%- set href = (home + "work/" + item.slug + "/") if item.hasCase else item.live %}
-    <li>
-      <a class="plist__row" href="{{ href }}"{% if not item.hasCase %} target="_blank" rel="noopener"{% endif %}
-         data-track="{{ 'project_open' if item.hasCase else 'live_demo_open' }}" data-track-label="{{ item.slug }}">
-        <span class="plist__title">{{ item.title }}{% if item.tagline %}<span class="plist__sep" aria-hidden="true">*</span><span class="plist__ctx">{{ item.tagline[lang] }}</span>{% endif %}{% if not item.hasCase %} ↗{% endif %}</span>
-        <span class="plist__thumb" aria-hidden="true"><img src="{{ item.cover }}" alt="" loading="lazy" decoding="async" style="object-position: {{ item.coverPos }}"></span>
-        <span class="plist__year mono mono--plain">{{ item.year }}</span>
-      </a>
-    </li>
-    {%- endfor %}
-  </ul>
+  {% set filterable = false %}{% include "partials/project-list.njk" %}
 </section>
 
 {#- 4. Экспертиза: три вкладки -#}

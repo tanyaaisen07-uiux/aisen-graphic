@@ -32,10 +32,6 @@ eleventyComputed:
 </section>
 
 <section class="container" aria-label="{{ t.work.heading }}">
-  <div class="work-grid" data-grid>
-    {%- for item in cases %}
-    {% include "partials/card.njk" %}
-    {%- endfor %}
-  </div>
+  {% set filterable = true %}{% include "partials/project-list.njk" %}
   <p class="work-empty soft" data-empty hidden>{{ t.work.empty }}</p>
 </section>
