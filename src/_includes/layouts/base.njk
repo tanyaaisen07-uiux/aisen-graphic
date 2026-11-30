@@ -7,7 +7,7 @@
   <meta name="description" content="{{ description }}">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#FFFFFF">
-  <script>document.documentElement.classList.add("js");try{var d=document.documentElement,th=localStorage.getItem("aisen-theme");if(th==="dark")d.setAttribute("data-theme","dark")}catch(e){}</script>
+  <script>document.documentElement.classList.add("js");try{var d=document.documentElement,th=localStorage.getItem("aisen-theme");if(th!=="light")d.setAttribute("data-theme","dark")}catch(e){}</script>
 
   {%- if site.languages.length > 1 %}
   {%- for l in site.languages %}
@@ -39,6 +39,8 @@
     {{ content | safe }}
   </main>
   {% include "partials/footer.njk" %}
+  <script src="/assets/js/vendor/gsap.min.js?v={{ build.version }}" defer></script>
+  <script src="/assets/js/cursor.js?v={{ build.version }}" defer></script>
   <script src="/assets/js/main.js?v={{ build.version }}" type="module"></script>
 </body>
 </html>

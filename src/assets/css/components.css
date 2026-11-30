@@ -719,3 +719,14 @@ body, .site-header, .section--dark, .contact-band, .site-footer { transition: ba
   .hero__intro-more { display: none; }
   .cap { padding: 1rem 0; }
 }
+
+/* Курсор-круг (только мышь). Белый круг с difference инвертирует всё под собой. */
+.cursor-dot { display: none; }
+@media (pointer: fine) {
+  .has-cursor, .has-cursor * { cursor: none !important; }
+  .has-cursor .cursor-dot {
+    display: block; position: fixed; left: 0; top: 0; z-index: 9999;
+    border-radius: 50%; background: #fff; mix-blend-mode: difference;
+    pointer-events: none; will-change: transform, width, height;
+  }
+}
