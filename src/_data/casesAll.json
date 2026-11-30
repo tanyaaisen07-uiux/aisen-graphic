@@ -338,8 +338,8 @@
     "slug": "lumia",
     "title": "LUMIA",
     "categories": [
-      "web",
-      "product"
+      "brand",
+      "web"
     ],
     "year": 2025,
     "type": "client",
@@ -347,7 +347,7 @@
     "hasCase": true,
     "live": "https://lumia-web.netlify.app/",
     "liveKind": "site",
-    "cover": "/assets/img/covers/lumia.webp",
+    "cover": "/assets/img/lumia/storefront.webp",
     "coverPos": "center",
     "sites": [
       "main",
@@ -355,7 +355,7 @@
     ],
     "order": {
       "main": 3,
-      "ru": 6
+      "ru": 3
     },
     "summary": {
       "en": "E-commerce website for a flower shop in Spain, with a homepage chosen through a user test.",
@@ -364,64 +364,70 @@
     },
     "case": {
       "ru": {
-        "label": "Кейс · Веб · E-commerce",
-        "platform": "Сайт на Webflow",
-        "lead": "Интернет-магазин цветов в Испании: сайт на двух языках, айдентика и упаковка. Главную страницу выбрали по тесту, а не на вкус: 7 из 8 пользователей предпочли вариант с блоком бестселлеров.",
+        "label": "Кейс · Айдентика · Упаковка",
+        "platform": "Айдентика, упаковка, сайт",
+        "lead": "Цветочный магазин: логотип, палитра, упаковка и сайт в одном стиле. Главную страницу сайта выбрали по тесту: 7 из 8 пользователей предпочли вариант с бестселлерами.",
         "decisions": [
           {
-            "title": "Проблема",
-            "text": "Главная страница не помогала выбрать: чтобы найти букет, покупатель листал весь каталог."
+            "title": "Знак",
+            "text": "Тюльпан со звездой над словом LUMIA и подпись Flores. Антиква делает бренд спокойным и дорогим, знак читается на крафте, белом и тёмно-зелёном."
           },
           {
-            "title": "Решение",
-            "text": "Две версии главной сравнили на восьми пользователях. В версии B бестселлеры стоят на первом экране."
+            "title": "Палитра",
+            "text": "Четыре цвета: тёмно-зелёный #3C4629, шалфей #B0B796, сливочный #F4E7D6 и светлое золото #F8DF9A. Зелёный для логотипа, светлые тона для упаковки."
           },
           {
-            "title": "Результат",
-            "text": "7 из 8 выбрали версию B: в ней нужный букет находят быстрее. Она внедрена, сайт и упаковка оформлены в одном стиле."
+            "title": "Носители",
+            "text": "Пакет, подарочная коробка, крафтовая упаковка букета, визитка и шапка Instagram собраны в одной системе."
           }
         ],
-        "role": "Веб-дизайн, сборка в Webflow, A/B-тесты"
+        "role": "Логотип, палитра, упаковка, сайт",
+        "mediaLabel": "Айдентика на носителях",
+        "mediaLead": "Подарочная коробка, крафтовая упаковка, визитка, Instagram и палитра."
       },
       "en": {
-        "label": "Case · Web · E-commerce",
-        "platform": "Webflow website",
-        "lead": "An online flower shop in Spain: a bilingual website, brand identity and packaging. The homepage was chosen by a test, not by taste: 7 of 8 users preferred the version with a bestsellers block.",
+        "label": "Case · Brand identity · Packaging",
+        "platform": "Identity, packaging, website",
+        "lead": "A flower shop: logo, palette, packaging and a website in one style. The homepage was chosen through a test: 7 of 8 users preferred the version with bestsellers.",
         "decisions": [
           {
-            "title": "Problem",
-            "text": "The homepage did not help people choose: shoppers scrolled the whole catalogue to find a bouquet."
+            "title": "The mark",
+            "text": "A tulip with a star above the word LUMIA and the Flores line. The serif keeps the brand calm and premium, and the mark reads on kraft, white and deep green."
           },
           {
-            "title": "Solution",
-            "text": "Two homepage versions were compared with eight users. Version B puts the bestsellers on the first screen."
+            "title": "Palette",
+            "text": "Four colours: deep green #3C4629, sage #B0B796, cream #F4E7D6 and light gold #F8DF9A. Green for the logo, light tones for packaging."
           },
           {
-            "title": "Result",
-            "text": "7 of 8 chose version B because the right bouquet is easier to find. It went live, with the website and packaging in one style."
+            "title": "Applications",
+            "text": "Bag, gift box, kraft bouquet wrap, business card and Instagram header work as one system."
           }
         ],
-        "role": "Web design, Webflow build, A/B tests"
+        "role": "Logo, palette, packaging, website",
+        "mediaLabel": "Identity in use",
+        "mediaLead": "Gift box, kraft wrap, business card, Instagram and the palette."
       },
       "es": {
-        "label": "Caso · Web · E-commerce",
-        "platform": "Web en Webflow",
-        "lead": "Una tienda online de flores en España: web bilingüe, identidad de marca y packaging. La página de inicio se eligió con una prueba con usuarios, no por gusto: 7 de 8 usuarios prefirieron la versión con el bloque «Más vendidos».",
+        "label": "Caso · Identidad · Packaging",
+        "platform": "Identidad, packaging, web",
+        "lead": "Una floristería en España: logotipo, paleta, packaging y web con un mismo estilo. La página de inicio se eligió con una prueba: 7 de 8 usuarios prefirieron la versión con los más vendidos.",
         "decisions": [
           {
-            "title": "Problema",
-            "text": "La página de inicio no ayudaba a elegir: el cliente recorría todo el catálogo para encontrar un ramo."
+            "title": "El símbolo",
+            "text": "Un tulipán con una estrella sobre la palabra LUMIA y la línea Flores. La serif da a la marca un tono tranquilo y cuidado, y el símbolo se lee sobre kraft, blanco y verde oscuro."
           },
           {
-            "title": "Solución",
-            "text": "Se compararon dos versiones de la home con ocho usuarios. La versión B muestra los más vendidos en la primera pantalla."
+            "title": "Paleta",
+            "text": "Cuatro colores: verde oscuro #3C4629, salvia #B0B796, crema #F4E7D6 y oro claro #F8DF9A. Verde para el logotipo, tonos claros para el packaging."
           },
           {
-            "title": "Resultado",
-            "text": "7 de 8 eligieron la versión B porque el ramo se encuentra antes. Es la que se publicó, con la web y el packaging en un mismo estilo."
+            "title": "Aplicaciones",
+            "text": "Bolsa, caja de regalo, envoltorio de kraft, tarjeta y cabecera de Instagram funcionan como un sistema."
           }
         ],
-        "role": "Diseño web, desarrollo en Webflow, tests A/B"
+        "role": "Logotipo, paleta, packaging, web",
+        "mediaLabel": "La identidad en uso",
+        "mediaLead": "Caja de regalo, envoltorio de kraft, tarjeta, Instagram y la paleta."
       }
     },
     "tagline": {
@@ -429,7 +435,57 @@
       "es": "floristería",
       "ru": "цветочный магазин"
     },
-    "draft": true
+    "listType": {
+      "ru": "Айдентика и упаковка",
+      "en": "Identity & Packaging",
+      "es": "Identidad y packaging"
+    },
+    "media": [
+      {
+        "group": [
+          {
+            "src": "/assets/img/lumia/bouquet-box.webp",
+            "ratio": "1 / 1",
+            "caption": {
+              "ru": "Подарочная коробка, пакет и бирка",
+              "en": "Gift box, bag and tag",
+              "es": "Caja de regalo, bolsa y etiqueta"
+            }
+          },
+          {
+            "src": "/assets/img/lumia/bouquet-kraft.webp",
+            "ratio": "1 / 1",
+            "caption": {
+              "ru": "Крафтовая упаковка букета",
+              "en": "Kraft bouquet wrap",
+              "es": "Envoltorio de kraft para el ramo"
+            }
+          }
+        ]
+      },
+      {
+        "group": [
+          {
+            "src": "/assets/img/lumia/flatlay.webp",
+            "ratio": "1 / 1",
+            "caption": {
+              "ru": "Визитка, пакет и Instagram",
+              "en": "Business card, bag and Instagram",
+              "es": "Tarjeta, bolsa e Instagram"
+            }
+          },
+          {
+            "src": "/assets/img/lumia/palette.webp",
+            "ratio": "1 / 1",
+            "caption": {
+              "ru": "Палитра бренда",
+              "en": "Brand palette",
+              "es": "Paleta de marca"
+            }
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "art-cook",
@@ -480,7 +536,9 @@
         ],
         "baLabel": "От вайрфрейма к дизайну",
         "baLead": "Передвиньте ползунок: та же страница курса в виде вайрфрейма и в финальном дизайне с новым брендом.",
-        "role": "Предложение, айдентика и сайт"
+        "role": "Предложение, айдентика и сайт",
+        "mediaLabel": "Бренд на носителях",
+        "mediaLead": "Логотип, лайтбокс, форма команды и фартук: один терракотовый акцент и сочетание антиквы с гротеском."
       },
       "en": {
         "label": "Case · Brand · Web",
@@ -502,7 +560,9 @@
         ],
         "baLabel": "From wireframe to design",
         "baLead": "Drag the slider: the same course page as a wireframe and as the final design with the new brand.",
-        "role": "Offer, brand identity and website"
+        "role": "Offer, brand identity and website",
+        "mediaLabel": "The brand in use",
+        "mediaLead": "Logo, lightbox, team wear and apron: one terracotta accent and a serif paired with a grotesque."
       },
       "es": {
         "label": "Caso · Marca · Web",
@@ -524,7 +584,9 @@
         ],
         "baLabel": "Del wireframe al diseño",
         "baLead": "Mueve el control: la misma página del curso como wireframe y como diseño final con la nueva marca.",
-        "role": "Oferta, identidad de marca y web"
+        "role": "Oferta, identidad de marca y web",
+        "mediaLabel": "La marca en uso",
+        "mediaLead": "Logotipo, lightbox, ropa del equipo y delantal: un solo acento terracota y una serif combinada con una grotesca."
       }
     },
     "beforeAfter": [
@@ -567,7 +629,49 @@
       "ru": "Цифровой дизайн",
       "en": "Digital Design",
       "es": "Diseño digital"
-    }
+    },
+    "media": [
+      {
+        "group": [
+          {
+            "src": "/assets/img/art-cook/logo.webp",
+            "ratio": "1440 / 900",
+            "caption": {
+              "ru": "Логотип: кухонные инструменты на перекладине",
+              "en": "Logo: kitchen tools hanging from a rail",
+              "es": "Logotipo: utensilios colgados de una barra"
+            }
+          },
+          {
+            "src": "/assets/img/art-cook/tshirt.webp",
+            "ratio": "1440 / 900",
+            "caption": {
+              "ru": "Футболка для команды",
+              "en": "Team T-shirt",
+              "es": "Camiseta del equipo"
+            }
+          }
+        ]
+      },
+      {
+        "src": "/assets/img/art-cook/lightbox.webp",
+        "ratio": "1676 / 958",
+        "caption": {
+          "ru": "Лайтбокс: «Cooking is art»",
+          "en": "Lightbox: “Cooking is art”",
+          "es": "Lightbox: «Cooking is art»"
+        }
+      },
+      {
+        "src": "/assets/img/art-cook/apron.webp",
+        "ratio": "1366 / 768",
+        "caption": {
+          "ru": "Фартук и планшет для мастер-классов",
+          "en": "Apron and clipboard for masterclasses",
+          "es": "Delantal y portapapeles para las clases"
+        }
+      }
+    ]
   },
   {
     "slug": "kun",
@@ -1171,6 +1275,7 @@
       "ru": "Реклама",
       "en": "Advertising",
       "es": "Publicidad"
-    }
+    },
+    "draft": true
   }
 ]

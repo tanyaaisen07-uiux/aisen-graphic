@@ -143,7 +143,7 @@ eleventyComputed:
   {%- set ba = t.case.beforeAfter -%}
   <section class="container case__section{% if not c.decisions %} case__section--last{% endif %}" aria-labelledby="ba-label">
     <div class="case__grid">
-      <p class="mono accent case__side" id="ba-label">01 · {{ c.baLabel or ba.label }}</p>
+      <p class="mono accent case__side" id="ba-label">{{ "02" if item.media else "01" }} · {{ c.baLabel or ba.label }}</p>
       <p class="case__statement">{{ c.baLead or ba.lead }}</p>
     </div>
     <div class="ba-list">
@@ -178,7 +178,7 @@ eleventyComputed:
   {%- if c.decisions %}
   <section class="container case__section" aria-labelledby="dec-label">
     <div class="case__grid">
-      <p class="mono accent case__side" id="dec-label">02 · {{ t.case.decisionsLabel }}</p>
+      <p class="mono accent case__side" id="dec-label">{{ "03" if (item.media and item.beforeAfter) else "02" }} · {{ t.case.decisionsLabel }}</p>
       <p class="case__statement">{{ t.case.decisionsLead }}</p>
     </div>
     <div class="decisions">
