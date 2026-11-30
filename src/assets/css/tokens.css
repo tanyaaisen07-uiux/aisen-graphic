@@ -1,0 +1,125 @@
+/* ==========================================================================
+   Aisen Studio · дизайн-токены
+   Палитра: светлая и тёмная тема, пять акцентных цветов на выбор.
+   Все цвета, шрифты, размеры и движение задаются только здесь.
+   ========================================================================== */
+
+:root {
+  /* Капля: одна форма для всех размеров */
+  --drop-radius: 50% 50% 50% 0;
+  /* Палитра: светлая тема. Акцент выбирается из пяти цветов (data-accent). */
+  --a-fill: #9BE7C4;        /* заливки на светлой теме */
+  --a-deep: #0B7A55;        /* акцентный текст и линии на светлой теме */
+  --a-neon: #3DFFB0;        /* акцент на тёмной теме */
+  --milk: #FFFFFF;          /* основной фон */
+  --paper: #F6F6F4;         /* карточки, подложки */
+  --graphite: #151917;      /* текст, кнопки */
+  --text-soft: #3A423E;     /* вторичный текст */
+  --line: #7B837E;          /* только линии */
+  --accent-text: var(--a-deep);
+  --accent-fill: var(--a-fill);
+  --on-accent: #151917;     /* текст на акцентной заливке */
+  --dark-bg: #151917;       /* тёмные секции */
+  --dark-fg: #FFFFFF;
+  --terracotta: var(--accent-text);      /* историческое имя: акцентный текст */
+  --terracotta-light: var(--a-fill);     /* подписи на тёмных секциях */
+
+  /* Семантика */
+  --color-bg: var(--milk);
+  --color-surface: var(--paper);
+  --color-ink: var(--graphite);
+  --color-ink-soft: var(--text-soft);
+  --color-accent: var(--accent-text);
+  --color-on-dark: var(--dark-fg);
+  --color-on-dark-soft: var(--terracotta-light);
+  --color-rule: color-mix(in srgb, var(--graphite) 32%, transparent);
+  --color-rule-soft: color-mix(in srgb, var(--graphite) 16%, transparent);
+  --color-rule-dark: color-mix(in srgb, var(--dark-fg) 22%, transparent);
+  --color-focus: var(--accent-text);
+  --color-error: #9B2C2C;
+  --color-success: #2F6B3F;
+
+  /* Шрифты: только прямые начертания, без курсива */
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* Типографическая шкала (mobile → desktop) */
+  --fs-hero: clamp(3rem, 1.2rem + 7.4vw, 7rem);       /* 48 → 112 px */
+  --fs-display: clamp(4rem, 1.5rem + 10vw, 11rem);    /* 64 → 176 px */
+  --fs-h1: clamp(2.75rem, 1.5rem + 5vw, 5rem);        /* 44 → 80 px */
+  --fs-h2: clamp(2.5rem, 1.6rem + 3.6vw, 4.5rem);     /* 40 → 72 px */
+  --fs-h3: clamp(1.75rem, 1.3rem + 1.8vw, 3rem);      /* 28 → 48 px */
+  --fs-h4: clamp(1.5rem, 1.3rem + 0.8vw, 1.875rem);   /* 24 → 30 px */
+  --fs-lead: clamp(1.375rem, 1.1rem + 1.1vw, 2.375rem); /* 22 → 38 px */
+  --fs-body: 1.125rem;                                /* 18 px */
+  --fs-small: 0.9375rem;                              /* 15 px */
+  --fs-label: 0.875rem;                               /* 14 px */
+  --fs-micro: 0.8125rem;                              /* 13 px */
+
+  --lh-tight: 1.0;
+  --lh-heading: 1.1;
+  --lh-body: 1.6;
+  --tracking-label: 0.12em;  /* только для моноширинных меток */
+
+  /* Отступы (шаг 4 px) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --section-gap: clamp(5rem, 3rem + 6vw, 8.75rem);    /* 80 → 140 px */
+
+  /* Сетка */
+  --container: 90rem;                                  /* 1440 px */
+  --gutter: clamp(1.25rem, 4vw, 4rem);                 /* 20 → 64 px */
+  --header-h: 5.25rem;                                 /* 84 px */
+
+  /* Формы */
+  --radius-sm: 0.5rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 999px;
+
+  /* Движение */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 200ms;
+  --dur-base: 320ms;
+  --dur-slow: 800ms;
+}
+
+/* Акцентные цвета */
+:root[data-accent="yellow"]     { --a-fill: #FFE066; --a-deep: #8A6A00; --a-neon: #FFE600; }
+:root[data-accent="lavender"] { --a-fill: #C9B8FF; --a-deep: #5B3FD6; --a-neon: #B79CFF; }
+:root[data-accent="blue"]     { --a-fill: #A9D4FF; --a-deep: #1F5FBF; --a-neon: #5CB8FF; }
+:root[data-accent="pink"]     { --a-fill: #FFB8D2; --a-deep: #B4235F; --a-neon: #FF6FA8; }
+
+/* Тёмная тема */
+:root[data-theme="dark"] {
+  --milk: #0C0D0E;
+  --paper: #17191B;
+  --graphite: #F1F3F0;
+  --text-soft: #C4CAC6;
+  --line: #7E8682;
+  --accent-text: var(--a-neon);
+  --accent-fill: var(--a-neon);
+  --on-accent: #0C0D0E;
+  --dark-bg: #17191B;
+  --dark-fg: #F1F3F0;
+  --terracotta-light: var(--a-neon);
+  --color-error: #FF8A8A;
+  --color-success: #7FD79A;
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "langName": "English",
+  "skip": "Skip to content",
+  "nav": {
+    "work": "Work",
+    "expertise": "Expertise",
+    "studio": "Studio",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "home": "Aisen Studio, to the top"
+  },
+  "categories": {
+    "all": "All",
+    "brand": "Brand",
+    "web": "Web",
+    "product": "Product",
+    "visual": "Visual"
+  },
+  "catMeta": {
+    "brand": "Brand",
+    "web": "Web",
+    "product": "Product",
+    "uiux": "UI/UX",
+    "visual": "Visual"
+  },
+  "types": {
+    "client": "Client project",
+    "inProgress": "In progress",
+    "concept": "Concept",
+    "team": "Team project"
+  },
+  "nameChanged": "Client name changed for confidentiality",
+  "links": {
+    "openCase": "Open case",
+    "site": "Live site ↗",
+    "behance": "On Behance ↗",
+    "allWork": "[ View all work ]",
+    "demo": "Open demo ↗"
+  },
+  "home": {
+    "title": "Aisen Studio · Brand, Web & Product Designer",
+    "description": "Aisen Studio: brand identity, websites and digital products. Custom design, no templates.",
+    "label": "Independent studio by Tania Aisen",
+    "titleLines": [
+      "Design with purpose.",
+      "Build with clarity."
+    ],
+    "role": "Brand identity, websites and digital products for small businesses and online schools",
+    "words": [
+      {
+        "label": "Brand",
+        "tab": "brand"
+      },
+      {
+        "label": "Digital",
+        "tab": "web"
+      },
+      {
+        "label": "Product",
+        "tab": "product"
+      },
+      {
+        "label": "Graphics",
+        "tab": "visual"
+      }
+    ],
+    "intro": "From the first logo to a website that brings in bookings and orders. Custom design, no templates.",
+    "toWork": "Selected work",
+    "shapeLabel": "Change the shape",
+    "caps": [
+      "Brand identity",
+      "Web design",
+      "UI/UX design",
+      "Product design",
+      "Design systems",
+      "Ad creatives",
+      "Retouching & packaging"
+    ],
+    "capsLabel": "Capabilities",
+    "workTitle": "Selected work",
+    "forPrefix": "Portfolio for "
+  },
+  "expertise": {
+    "label": "Expertise",
+    "related": "Related projects",
+    "tabs": [
+      {
+        "key": "brand",
+        "title": "Brand",
+        "lead": "Identity that works everywhere it appears: from a logo to a full visual system.",
+        "items": [
+          "Brand identity",
+          "Logo, colour, type",
+          "Visual systems",
+          "Packaging",
+          "Social and print graphics",
+          "Brand guidelines"
+        ],
+        "projects": [
+          "kun",
+          "art-cook"
+        ]
+      },
+      {
+        "key": "web",
+        "title": "Web",
+        "lead": "Websites that look custom and work hard: clear structure, fast pages, measured results.",
+        "items": [
+          "Websites and landing pages",
+          "Responsive design",
+          "Webflow and Framer",
+          "Hand-coded front-end",
+          "A/B tests",
+          "Analytics setup"
+        ],
+        "projects": [
+          "lumia",
+          "art-cook"
+        ]
+      },
+      {
+        "key": "product",
+        "title": "Product",
+        "lead": "Interfaces for real work: flows, roles, tables, states and the system that holds them together.",
+        "items": [
+          "UX research",
+          "User flows",
+          "Wireframes and prototypes",
+          "UI for SaaS and dashboards",
+          "Design systems",
+          "Developer handoff"
+        ],
+        "projects": [
+          "cohorta",
+          "lumia"
+        ]
+      },
+      {
+        "key": "visual",
+        "title": "Graphics",
+        "lead": "Visuals for advertising and print: from the idea and AI options to finished layouts in every format needed.",
+        "items": [
+          "Ad creatives and banners",
+          "Adaptation for Meta, Stories and web",
+          "Posters and print layouts",
+          "Retouching and AI compositing",
+          "Packaging and dielines",
+          "Social media graphics"
+        ],
+        "projects": [
+          "fabulous-teo",
+          "jewelry-visuals",
+          "kun"
+        ]
+      }
+    ]
+  },
+  "studio": {
+    "label": "Studio · Founder & designer",
+    "statement": "Aisen Studio is a small independent practice. One designer from brief to launch: brand, website and product interface speak the same language, and every decision has a business reason behind it.",
+    "note": "Before design: more than ten years in finance. Numbers, processes and margins are part of how the work is shaped.",
+    "caption": "Tania Aisen · Spain",
+    "portraitAlt": "Portrait of Tania Aisen",
+    "workWithMe": "[ Work with me ]",
+    "steps": [
+      {
+        "title": "Understand",
+        "text": "Goals, users and constraints first, so the brief is clear for both sides."
+      },
+      {
+        "title": "Design",
+        "text": "Structure, flows and a visual system, tested on real content."
+      },
+      {
+        "title": "Build",
+        "text": "Responsive front-end or a clean handoff with components and states."
+      },
+      {
+        "title": "Measure",
+        "text": "Analytics and A/B tests show what works, then it gets better."
+      }
+    ],
+    "xpLabel": "Experience",
+    "xp": [
+      {
+        "years": "2021 - Present",
+        "place": "Aisen Studio",
+        "role": "Web & UI/UX Designer"
+      },
+      {
+        "years": "2021 - 2026",
+        "place": "Ella",
+        "role": "Product Designer, UI/UX Designer"
+      },
+      {
+        "years": "2004 - 2019",
+        "place": "Finance",
+        "role": "Finance Manager, Chief Accountant"
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "titleLines": [
+      "Have a project",
+      "in mind?"
+    ],
+    "start": "Start a project",
+    "localTime": "Local time · Spain",
+    "founder": "Founder, Aisen Studio",
+    "status": "Open to work & new projects",
+    "pageTitle": "Contact · Aisen Studio",
+    "pageDescription": "Start a project with Aisen Studio.",
+    "heading": "Let's talk",
+    "text": "Tell me about your project or the role you are hiring for.",
+    "elsewhere": "Elsewhere",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "About the project",
+      "send": "Send message",
+      "sending": "Sending…",
+      "success": "Thank you! Your message is sent. I'll reply soon.",
+      "error": "Something went wrong. Please try again or write on LinkedIn.",
+      "required": "Please fill in this field.",
+      "emailInvalid": "Please enter a valid email."
+    },
+    "cv": "Download CV",
+    "statusStudio": "Studio is open"
+  },
+  "work": {
+    "title": "Work · Aisen Studio",
+    "description": "Brand, web and product design projects by Aisen Studio.",
+    "eyebrow": "Brand · Web · Product",
+    "heading": "Work",
+    "intro": "Selected client projects and work in progress.",
+    "filterLabel": "Filter projects",
+    "empty": "No projects in this category yet."
+  },
+  "case": {
+    "back": "← All work",
+    "role": "Role",
+    "type": "Type",
+    "year": "Year",
+    "platform": "Platform",
+    "demo": "Live demo",
+    "playground": {
+      "label": "Product UI playground",
+      "lead": "Switch the role, the theme and the state. The same screen adapts to each person and each moment.",
+      "role": "Role",
+      "theme": "Theme",
+      "state": "State",
+      "roles": {
+        "student": "Student",
+        "instructor": "Instructor",
+        "admin": "Admin"
+      },
+      "themes": {
+        "light": "Light",
+        "dark": "Dark"
+      },
+      "states": {
+        "default": "Default",
+        "empty": "Empty",
+        "loading": "Loading"
+      },
+      "caption": "Simplified concept screens with sample data. The full flows are in the live demo."
+    },
+    "decisionsLabel": "Problem and result",
+    "decisionsLead": "Problem, solution and result.",
+    "demoCta": "Explore the live demo",
+    "next": "Next project",
+    "beforeAfter": {
+      "label": "Before and after",
+      "lead": "Move the slider to compare the original photo with the result.",
+      "before": "Before",
+      "after": "After",
+      "aria": "Before and after comparison"
+    }
+  },
+  "footer": {
+    "signature": "Custom design, no templates.",
+    "rights": "© {year} Aisen Studio"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page doesn't exist or has moved.",
+    "home": "Go to home page"
+  },
+  "theme": {
+    "label": "Theme and accent colour",
+    "toggle": "Switch between light and dark theme",
+    "colors": {
+      "yellow": "Accent: yellow",
+      "mint": "Accent: mint",
+      "lavender": "Accent: lavender",
+      "blue": "Accent: blue",
+      "pink": "Accent: pink"
+    }
+  },
+  "tools": {
+    "label": "Tool stack",
+    "rows": [
+      {
+        "title": "Design",
+        "items": [
+          "Figma",
+          "Photoshop",
+          "Illustrator",
+          "Midjourney"
+        ]
+      },
+      {
+        "title": "Web build",
+        "items": [
+          "Webflow",
+          "Framer",
+          "Tilda",
+          "HTML & CSS"
+        ]
+      },
+      {
+        "title": "AI prototyping",
+        "items": [
+          "Claude Code",
+          "Cursor"
+        ]
+      }
+    ]
+  }
+}

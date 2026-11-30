@@ -1,0 +1,332 @@
+{
+  "langName": "Español",
+  "skip": "Ir al contenido",
+  "nav": {
+    "work": "Proyectos",
+    "expertise": "Servicios",
+    "studio": "Estudio",
+    "contact": "Contacto",
+    "menu": "Menú",
+    "close": "Cerrar",
+    "home": "Aisen Studio, ir al inicio"
+  },
+  "categories": {
+    "all": "Todos",
+    "brand": "Marca",
+    "web": "Web",
+    "product": "Producto",
+    "visual": "Visual"
+  },
+  "catMeta": {
+    "brand": "Marca",
+    "web": "Web",
+    "product": "Producto",
+    "uiux": "UI/UX",
+    "visual": "Visual"
+  },
+  "types": {
+    "client": "Proyecto para cliente",
+    "inProgress": "En curso",
+    "concept": "Concepto",
+    "team": "Proyecto en equipo"
+  },
+  "nameChanged": "Nombre del cliente cambiado por confidencialidad",
+  "links": {
+    "openCase": "Ver caso",
+    "site": "Ver la web ↗",
+    "behance": "En Behance ↗",
+    "allWork": "[ Ver todos los proyectos ]",
+    "demo": "Abrir demo ↗"
+  },
+  "home": {
+    "title": "Aisen Studio · Diseñadora de marca, web y producto digital",
+    "description": "Aisen Studio: identidad de marca, webs y productos digitales. Diseño a medida, sin plantillas.",
+    "label": "Estudio independiente de Tania Aisen",
+    "titleLines": [
+      "Diseñar con propósito.",
+      "Construir con claridad."
+    ],
+    "role": "Identidad de marca, webs y productos digitales para pequeños negocios y escuelas online",
+    "words": [
+      {
+        "label": "Marca",
+        "tab": "brand"
+      },
+      {
+        "label": "Digital",
+        "tab": "web"
+      },
+      {
+        "label": "Producto",
+        "tab": "product"
+      },
+      {
+        "label": "Gráfica",
+        "tab": "visual"
+      }
+    ],
+    "intro": "Del primer logotipo a una web que trae reservas y pedidos. Diseño a medida, sin plantillas.",
+    "toWork": "Proyectos destacados",
+    "shapeLabel": "Cambiar la forma",
+    "caps": [
+      "Identidad de marca",
+      "Diseño web",
+      "Diseño UI/UX",
+      "Diseño de producto",
+      "Sistemas de diseño",
+      "Creatividades publicitarias",
+      "Retoque y packaging"
+    ],
+    "capsLabel": "Especialidades",
+    "workTitle": "Proyectos destacados",
+    "forPrefix": "Portafolio para "
+  },
+  "expertise": {
+    "label": "Servicios",
+    "related": "Proyectos relacionados",
+    "tabs": [
+      {
+        "key": "brand",
+        "title": "Marca",
+        "lead": "Una identidad que funciona en todas partes: del logotipo a un sistema visual completo.",
+        "items": [
+          "Identidad de marca",
+          "Logotipo, color, tipografía",
+          "Sistemas visuales",
+          "Packaging",
+          "Gráfica para redes sociales e impresión",
+          "Manual de marca"
+        ],
+        "projects": [
+          "kun",
+          "art-cook"
+        ]
+      },
+      {
+        "key": "web",
+        "title": "Web",
+        "lead": "Webs a medida que rinden: estructura clara, páginas rápidas y resultados medibles.",
+        "items": [
+          "Webs y landing pages",
+          "Diseño responsive",
+          "Webflow y Framer",
+          "Maquetación en código",
+          "Pruebas A/B",
+          "Configuración de analítica"
+        ],
+        "projects": [
+          "lumia",
+          "art-cook"
+        ]
+      },
+      {
+        "key": "product",
+        "title": "Producto",
+        "lead": "Interfaces para el trabajo diario: flujos, roles, tablas, estados y el sistema que los une.",
+        "items": [
+          "Investigación UX",
+          "Flujos de usuario",
+          "Wireframes y prototipos",
+          "UI para SaaS y paneles de administración",
+          "Sistemas de diseño",
+          "Entrega a desarrollo"
+        ],
+        "projects": [
+          "cohorta",
+          "lumia"
+        ]
+      },
+      {
+        "key": "visual",
+        "title": "Gráfica",
+        "lead": "Visuales para publicidad e impresión: de la idea y las opciones con IA a maquetas finales en todos los formatos necesarios.",
+        "items": [
+          "Creatividades y banners",
+          "Adaptación a Meta, Stories y web",
+          "Pósteres y maquetas de impresión",
+          "Retoque y composición con IA",
+          "Packaging y troqueles",
+          "Gráficos para redes sociales"
+        ],
+        "projects": [
+          "fabulous-teo",
+          "jewelry-visuals",
+          "kun"
+        ]
+      }
+    ]
+  },
+  "studio": {
+    "label": "Estudio · Fundadora y diseñadora",
+    "statement": "Aisen Studio es un estudio independiente en el que una misma diseñadora acompaña cada proyecto del encargo al lanzamiento: marca, web e interfaz de producto hablan el mismo idioma, y cada decisión tiene una razón de negocio.",
+    "note": "Antes del diseño, más de diez años en finanzas. Cifras, procesos y márgenes forman parte de cada decisión.",
+    "caption": "Tania Aisen · España",
+    "portraitAlt": "Retrato de Tania Aisen",
+    "workWithMe": "[ Trabajemos juntos ]",
+    "steps": [
+      {
+        "title": "Entender",
+        "text": "Primero objetivos, usuarios y limitaciones, para que el encargo quede claro para ambas partes."
+      },
+      {
+        "title": "Diseñar",
+        "text": "Estructura, flujos y un sistema visual, probados con contenido real."
+      },
+      {
+        "title": "Construir",
+        "text": "Diseño y desarrollo web adaptables a todos los dispositivos, o una entrega limpia a desarrollo, con componentes y estados."
+      },
+      {
+        "title": "Medir",
+        "text": "La analítica y las pruebas A/B muestran qué funciona, y a partir de ahí se mejora."
+      }
+    ],
+    "xpLabel": "Experiencia",
+    "xp": [
+      {
+        "years": "2021 - Actualidad",
+        "place": "Aisen Studio",
+        "role": "Diseñadora web y UI/UX"
+      },
+      {
+        "years": "2021 - 2026",
+        "place": "Ella",
+        "role": "Product Designer, diseñadora UI/UX"
+      },
+      {
+        "years": "2004 - 2019",
+        "place": "Finanzas",
+        "role": "Responsable financiera, jefa de contabilidad"
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contacto",
+    "titleLines": [
+      "¿Tienes un proyecto",
+      "en mente?"
+    ],
+    "start": "Empezar un proyecto",
+    "localTime": "Hora local · España",
+    "founder": "Fundadora, Aisen Studio",
+    "status": "Disponible para nuevas oportunidades y proyectos",
+    "pageTitle": "Contacto · Aisen Studio",
+    "pageDescription": "Empieza un proyecto con Aisen Studio.",
+    "heading": "Hablemos",
+    "text": "Cuéntame tu proyecto o el puesto que buscas cubrir.",
+    "elsewhere": "También estoy en",
+    "form": {
+      "name": "Nombre",
+      "email": "Email",
+      "message": "Sobre el proyecto",
+      "send": "Enviar mensaje",
+      "sending": "Enviando…",
+      "success": "¡Gracias! Tu mensaje se ha enviado. Te responderé pronto.",
+      "error": "No se ha podido enviar. Inténtalo de nuevo o escríbeme por LinkedIn.",
+      "required": "Rellena este campo.",
+      "emailInvalid": "Introduce un email válido."
+    },
+    "cv": "Descargar CV",
+    "statusStudio": "El estudio está abierto"
+  },
+  "work": {
+    "title": "Proyectos · Aisen Studio",
+    "description": "Proyectos de marca, web y diseño de producto de Aisen Studio.",
+    "eyebrow": "Marca · Web · Producto",
+    "heading": "Proyectos",
+    "intro": "Proyectos para clientes y trabajos en curso.",
+    "filterLabel": "Filtrar proyectos",
+    "empty": "Todavía no hay proyectos en esta categoría."
+  },
+  "case": {
+    "back": "← Todos los proyectos",
+    "role": "Rol",
+    "type": "Tipo",
+    "year": "Año",
+    "platform": "Plataforma",
+    "demo": "Demo en vivo",
+    "playground": {
+      "label": "Demo de interfaz",
+      "lead": "Cambia el rol, el tema y el estado. La misma pantalla se adapta a cada persona y a cada momento.",
+      "role": "Rol",
+      "theme": "Tema",
+      "state": "Estado",
+      "roles": {
+        "student": "Estudiante",
+        "instructor": "Docente",
+        "admin": "Admin"
+      },
+      "themes": {
+        "light": "Claro",
+        "dark": "Oscuro"
+      },
+      "states": {
+        "default": "Normal",
+        "empty": "Vacío",
+        "loading": "Cargando"
+      },
+      "caption": "Pantallas simplificadas con datos de ejemplo. Los flujos completos están en la demo."
+    },
+    "decisionsLabel": "Problema y resultado",
+    "decisionsLead": "Problema, solución y resultado.",
+    "demoCta": "Explorar la demo",
+    "next": "Siguiente proyecto",
+    "beforeAfter": {
+      "label": "Antes y después",
+      "lead": "Desliza el control para comparar la foto original con el resultado.",
+      "before": "Antes",
+      "after": "Después",
+      "aria": "Comparación antes y después"
+    }
+  },
+  "footer": {
+    "signature": "Diseño a medida, sin plantillas.",
+    "rights": "© {year} Aisen Studio"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "Esta página no existe o se ha movido.",
+    "home": "Ir a la página de inicio"
+  },
+  "theme": {
+    "label": "Tema y color de acento",
+    "toggle": "Cambiar entre tema claro y oscuro",
+    "colors": {
+      "yellow": "Acento: amarillo",
+      "mint": "Acento: menta",
+      "lavender": "Acento: lavanda",
+      "blue": "Acento: azul",
+      "pink": "Acento: rosa"
+    }
+  },
+  "tools": {
+    "label": "Herramientas",
+    "rows": [
+      {
+        "title": "Diseño",
+        "items": [
+          "Figma",
+          "Photoshop",
+          "Illustrator",
+          "Midjourney"
+        ]
+      },
+      {
+        "title": "Desarrollo web",
+        "items": [
+          "Webflow",
+          "Framer",
+          "Tilda",
+          "HTML y CSS"
+        ]
+      },
+      {
+        "title": "Prototipos con IA",
+        "items": [
+          "Claude Code",
+          "Cursor"
+        ]
+      }
+    ]
+  }
+}

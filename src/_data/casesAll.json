@@ -1,0 +1,1117 @@
+[
+  {
+    "slug": "cohorta",
+    "title": "Cohorta",
+    "categories": [
+      "product"
+    ],
+    "year": 2026,
+    "type": "client",
+    "nameChanged": true,
+    "hasCase": true,
+    "live": "https://tanyaaisen07-uiux.github.io/cohorta/",
+    "cover": "/assets/img/covers/cohorta-card.webp",
+    "coverPos": "center",
+    "sites": [
+      "main",
+      "ru"
+    ],
+    "order": {
+      "main": 1,
+      "ru": 7
+    },
+    "summary": {
+      "en": "Learning platform for cohort-based schools: roles for students, instructors and admins, grading queue with AI drafts.",
+      "es": "Plataforma de aprendizaje para escuelas por cohortes: roles para estudiantes, docentes y administradores, cola de corrección con borradores de IA.",
+      "ru": "Учебная платформа для онлайн-школ с потоками: роли студентов, преподавателей и администраторов, очередь проверки с черновиками ИИ."
+    },
+    "case": {
+      "en": {
+        "label": "Case 01 · UI/UX · Product",
+        "lead": "An LMS for cohort-based online schools. Students, instructors, teaching assistants and admins work in one product, and each of them opens to their own next step.",
+        "platform": "Web app",
+        "decisions": [
+          {
+            "title": "Problem",
+            "text": "Instructors drown in grading, and students do not know what to do today."
+          },
+          {
+            "title": "Solution",
+            "text": "Four roles with their own flows and a grading queue where AI drafts a grade against the rubric."
+          },
+          {
+            "title": "Result",
+            "text": "No grade reaches a student until a person accepts, edits or discards it. A working prototype in code was delivered."
+          }
+        ],
+        "role": "UX/UI design and front-end",
+        "baLabel": "From prototype to product",
+        "baLead": "Drag the slider: the same page as a prototype and in the live demo built in code."
+      },
+      "es": {
+        "label": "Caso 01 · UI/UX · Producto",
+        "lead": "Un LMS para escuelas online por cohortes. Estudiantes, docentes, asistentes y administradores trabajan en un mismo producto, y cada uno empieza por su siguiente paso.",
+        "platform": "Aplicación web",
+        "decisions": [
+          {
+            "title": "Problema",
+            "text": "Los docentes se ahogan en correcciones y los estudiantes no saben qué hacer hoy."
+          },
+          {
+            "title": "Solución",
+            "text": "Cuatro roles con sus propios flujos y una cola de corrección donde la IA propone la nota según la rúbrica."
+          },
+          {
+            "title": "Resultado",
+            "text": "Ninguna nota llega al estudiante hasta que una persona la acepta, edita o descarta. Se entregó un prototipo funcional en código."
+          }
+        ],
+        "role": "Diseño UX/UI y front-end",
+        "baLabel": "Del prototipo al producto",
+        "baLead": "Mueve el control: la misma página como prototipo y en la demo real hecha en código."
+      },
+      "ru": {
+        "label": "Кейс 01 · UI/UX · Продукт",
+        "lead": "LMS для онлайн-школ с потоками. Студенты, преподаватели, ассистенты и администраторы работают в одном продукте, и каждый сразу видит свой следующий шаг.",
+        "platform": "Веб-приложение",
+        "decisions": [
+          {
+            "title": "Проблема",
+            "text": "Преподаватели тонут в проверке работ, а студенты не понимают, что делать сегодня."
+          },
+          {
+            "title": "Решение",
+            "text": "Четыре роли со своими сценариями и очередь проверки, где ИИ готовит черновик оценки по рубрике."
+          },
+          {
+            "title": "Результат",
+            "text": "Оценка не уходит студенту, пока её не принял, не изменил или не отклонил человек. Сдан рабочий прототип в коде."
+          }
+        ],
+        "role": "UX/UI-дизайн и фронтенд",
+        "baLabel": "От прототипа к продукту",
+        "baLead": "Передвиньте ползунок: та же страница в виде прототипа и в живом демо, собранном в коде."
+      }
+    },
+    "metaKeys": [
+      "uiux",
+      "product"
+    ],
+    "tagline": {
+      "en": "learning platform",
+      "es": "plataforma educativa",
+      "ru": "учебная платформа"
+    },
+    "beforeAfter": [
+      {
+        "before": "/assets/img/cohorta/queue-prototype.webp",
+        "after": "/assets/img/cohorta/queue-live.webp",
+        "ratio": "16 / 10",
+        "frame": "browser",
+        "url": "cohorta / instructor / grading queue",
+        "labels": {
+          "before": {
+            "en": "Prototype",
+            "es": "Prototipo",
+            "ru": "Прототип"
+          },
+          "after": {
+            "en": "Live product",
+            "es": "Producto real",
+            "ru": "Живой продукт"
+          }
+        },
+        "title": {
+          "en": "Instructor: grading queue",
+          "es": "Docente: cola de corrección",
+          "ru": "Преподаватель: очередь проверки"
+        },
+        "text": {
+          "en": "The structure set the order of work: status filters on top, the list by priority on the left, quick review on the right. In the live product the right panel gained the AI draft against the rubric and the instructor's decision: accept, edit or discard.",
+          "es": "La estructura marcó el orden de trabajo: filtros por estado arriba, la lista por prioridad a la izquierda y la revisión rápida a la derecha. En el producto real el panel derecho incorporó el borrador de la IA según la rúbrica y la decisión del docente: aceptar, editar o descartar.",
+          "ru": "Структура задала порядок работы: фильтры по статусу сверху, список по приоритету слева, быстрая проверка справа. В живом продукте в правой панели появились черновик оценки от ИИ по рубрике и решение преподавателя: принять, изменить или отклонить."
+        }
+      },
+      {
+        "before": "/assets/img/cohorta/student-prototype.webp",
+        "after": "/assets/img/cohorta/student-live.webp",
+        "ratio": "16 / 10",
+        "frame": "browser",
+        "url": "cohorta / student / home",
+        "labels": {
+          "before": {
+            "en": "Prototype",
+            "es": "Prototipo",
+            "ru": "Прототип"
+          },
+          "after": {
+            "en": "Live product",
+            "es": "Producto real",
+            "ru": "Живой продукт"
+          }
+        },
+        "title": {
+          "en": "Student: one next step",
+          "es": "Estudiante: un siguiente paso",
+          "ru": "Студент: один следующий шаг"
+        },
+        "text": {
+          "en": "In the prototype the home page is built around a single Continue block. In the product it is the next lesson with module progress, deadlines and the latest instructor feedback beside it, and locked lessons are clearly marked.",
+          "es": "En el prototipo la página de inicio gira en torno a un único bloque Continuar. En el producto es la siguiente lección con el progreso del módulo, los plazos y el último comentario del docente al lado, y las lecciones bloqueadas están bien marcadas.",
+          "ru": "В прототипе главная собрана вокруг одного блока «Продолжить». В продукте это следующий урок с прогрессом модуля, рядом дедлайны и последний отзыв преподавателя, а закрытые уроки честно помечены замком."
+        }
+      },
+      {
+        "before": "/assets/img/cohorta/admin-prototype.webp",
+        "after": "/assets/img/cohorta/admin-live.webp",
+        "ratio": "16 / 10",
+        "frame": "browser",
+        "url": "cohorta / admin / enrolments",
+        "labels": {
+          "before": {
+            "en": "Prototype",
+            "es": "Prototipo",
+            "ru": "Прототип"
+          },
+          "after": {
+            "en": "Live product",
+            "es": "Producto real",
+            "ru": "Живой продукт"
+          }
+        },
+        "title": {
+          "en": "Admin: enrolments",
+          "es": "Administración: matrículas",
+          "ru": "Администратор: записи на курсы"
+        },
+        "text": {
+          "en": "A table for 257 students across 6 cohorts: status filters, search and bulk actions. In the product every row shows status in colour and progress as a bar, so students at risk are visible without opening a profile.",
+          "es": "Una tabla para 257 estudiantes en 6 cohortes: filtros por estado, búsqueda y acciones masivas. En el producto cada fila muestra el estado en color y el progreso en una barra, así que los estudiantes en riesgo se ven sin abrir su ficha.",
+          "ru": "Таблица на 257 студентов в 6 потоках: фильтры по статусу, поиск и массовые действия. В продукте у каждой строки статус цветом и прогресс полосой, поэтому студентов, которые отстают, видно без открытия карточки."
+        }
+      }
+    ],
+    "draft": true
+  },
+  {
+    "slug": "duescape",
+    "title": "Duescape",
+    "categories": [
+      "product"
+    ],
+    "year": 2025,
+    "nameChanged": true,
+    "hasCase": true,
+    "draft": true,
+    "live": "https://tanyaaisen07-uiux.github.io/duescape-design-system/",
+    "liveKind": "site",
+    "cover": "/assets/img/covers/duescape.webp",
+    "coverPos": "center",
+    "sites": [
+      "main",
+      "ru"
+    ],
+    "order": {
+      "main": 2,
+      "ru": 8
+    },
+    "summary": {
+      "en": "Subscription tracker app that tells you what to cancel, not only what you pay: one total, one honest recommendation and a button to act on it.",
+      "es": "App de suscripciones que te dice qué cancelar, no solo cuánto pagas: un total, una recomendación honesta y un botón para actuar.",
+      "ru": "Трекер подписок, который подсказывает, что отменить, а не только сколько вы платите: одна сумма, одна честная рекомендация и кнопка, чтобы действовать."
+    },
+    "flashlight": {
+      "ratio": "393 / 852",
+      "screens": [
+        {
+          "dark": "/assets/img/duescape/home-dark.webp",
+          "light": "/assets/img/duescape/home-light.webp",
+          "alt": {
+            "en": "Home",
+            "es": "Inicio",
+            "ru": "Главная"
+          }
+        },
+        {
+          "dark": "/assets/img/duescape/subs-dark.webp",
+          "light": "/assets/img/duescape/subs-light.webp",
+          "alt": {
+            "en": "Subscriptions",
+            "es": "Suscripciones",
+            "ru": "Подписки"
+          }
+        },
+        {
+          "dark": "/assets/img/duescape/insights-dark.webp",
+          "light": "/assets/img/duescape/insights-light.webp",
+          "alt": {
+            "en": "Insights",
+            "es": "Análisis",
+            "ru": "Аналитика"
+          }
+        }
+      ]
+    },
+    "case": {
+      "en": {
+        "label": "Case · UI/UX · Mobile app",
+        "platform": "iOS app · Light and Dark",
+        "lead": "A mobile app for people who pay for 8 to 12 subscriptions and cancel nothing, because each one is buried inside its own service. The home screen puts the total first, the next charge second and one recommendation third, then gives that recommendation a button.",
+        "flLabel": "Light and Dark",
+        "flLead": "Move the cursor over the screens. The flashlight shows the same screen in the light theme: one layout, one set of components, only the token values change.",
+        "flHint": "Drag a finger across the screens",
+        "decisions": [
+          {
+            "title": "Problem",
+            "text": "Subscriptions are easy to start and easy to forget. Payments sit on different cards, nothing warns you before a renewal, and cancelling means visiting each service separately."
+          },
+          {
+            "title": "Solution",
+            "text": "One screen with the monthly total, the next charge and one recommendation with a button. Pause and cancel flows never auto-advance and end with the saving in money. Labelled navigation instead of five icons, and green reserved for status only."
+          },
+          {
+            "title": "Result",
+            "text": "33 screens in Light and Dark on one token layer: 55 primitives, 28 semantic tokens, 36 components with 111 variants, WCAG AA on every text pair, and a prototype with 118 connections and no dead ends."
+          }
+        ],
+        "role": "Product design: UI, UX, design system"
+      },
+      "es": {
+        "label": "Caso · UI/UX · App móvil",
+        "platform": "App iOS · Claro y oscuro",
+        "lead": "Una app móvil para quien paga entre 8 y 12 suscripciones y no cancela ninguna, porque cada una está escondida dentro de su propio servicio. La pantalla de inicio muestra primero el total, después el próximo cargo y en tercer lugar una recomendación con su botón.",
+        "flLabel": "Claro y oscuro",
+        "flLead": "Pasa el cursor por las pantallas. La linterna muestra la misma pantalla en el tema claro: una sola maquetación, los mismos componentes, solo cambian los valores de los tokens.",
+        "flHint": "Desliza el dedo por las pantallas",
+        "decisions": [
+          {
+            "title": "Problema",
+            "text": "Las suscripciones son fáciles de empezar y fáciles de olvidar. Los pagos van a tarjetas distintas, nada avisa antes de una renovación y cancelar obliga a entrar en cada servicio por separado."
+          },
+          {
+            "title": "Solución",
+            "text": "Una pantalla con el total mensual, el próximo cargo y una recomendación con botón. Los flujos de pausa y cancelación nunca avanzan solos y terminan mostrando el ahorro en dinero. Navegación con etiquetas en lugar de cinco iconos y el verde reservado solo para estados."
+          },
+          {
+            "title": "Resultado",
+            "text": "33 pantallas en claro y oscuro sobre una sola capa de tokens: 55 primitivos, 28 tokens semánticos, 36 componentes con 111 variantes, WCAG AA en cada par de texto y un prototipo con 118 conexiones sin callejones sin salida."
+          }
+        ],
+        "role": "Diseño de producto: UI, UX, sistema de diseño"
+      },
+      "ru": {
+        "label": "Кейс · UI/UX · Мобильное приложение",
+        "platform": "iOS-приложение · светлая и тёмная темы",
+        "lead": "Мобильное приложение для тех, кто платит за 8-12 подписок и ничего не отменяет, потому что каждая спрятана в своём сервисе. Главный экран показывает сначала общую сумму, потом ближайшее списание, а третьим одну рекомендацию с кнопкой.",
+        "flLabel": "Светлая и тёмная тема",
+        "flLead": "Проведите курсором по экранам. Фонарик показывает тот же экран в светлой теме: одна раскладка, одни компоненты, меняются только значения токенов.",
+        "flHint": "Проведите пальцем по экранам",
+        "decisions": [
+          {
+            "title": "Проблема",
+            "text": "Подписку легко оформить и легко забыть. Платежи идут с разных карт, перед продлением никто не предупреждает, а чтобы отменить, нужно заходить в каждый сервис отдельно."
+          },
+          {
+            "title": "Решение",
+            "text": "Один экран: сумма за месяц, ближайшее списание и одна рекомендация с кнопкой. Сценарии паузы и отмены не перескакивают дальше сами и заканчиваются экономией в деньгах. Навигация с подписями вместо пяти иконок, зелёный цвет оставлен только для статусов."
+          },
+          {
+            "title": "Результат",
+            "text": "33 экрана в светлой и тёмной теме на одном слое токенов: 55 примитивов, 28 семантических токенов, 36 компонентов со 111 вариантами, WCAG AA для всех пар текста и прототип со 118 связями без тупиков."
+          }
+        ],
+        "role": "Продуктовый дизайн: UI, UX, дизайн-система"
+      }
+    },
+    "metaKeys": [
+      "uiux",
+      "product"
+    ],
+    "tagline": {
+      "en": "subscription app",
+      "es": "app de suscripciones",
+      "ru": "трекер подписок"
+    },
+    "type": "client"
+  },
+  {
+    "slug": "lumia",
+    "title": "LUMIA",
+    "categories": [
+      "web",
+      "product"
+    ],
+    "year": 2025,
+    "type": "client",
+    "nameChanged": true,
+    "hasCase": true,
+    "live": "https://lumia-web.netlify.app/",
+    "liveKind": "site",
+    "cover": "/assets/img/covers/lumia.webp",
+    "coverPos": "center",
+    "sites": [
+      "main",
+      "ru"
+    ],
+    "order": {
+      "main": 3,
+      "ru": 6
+    },
+    "summary": {
+      "en": "E-commerce website for a flower shop in Spain, with a homepage chosen through a user test.",
+      "es": "Tienda online de flores en España, con la página de inicio elegida mediante una prueba con usuarios.",
+      "ru": "Интернет-магазин цветов с главной страницей, выбранной по тесту с пользователями."
+    },
+    "case": {
+      "ru": {
+        "label": "Кейс · Веб · E-commerce",
+        "platform": "Сайт на Webflow",
+        "lead": "Интернет-магазин цветов в Испании: сайт на двух языках, айдентика и упаковка. Главную страницу выбрали по тесту, а не на вкус: 7 из 8 пользователей предпочли вариант с блоком бестселлеров.",
+        "decisions": [
+          {
+            "title": "Проблема",
+            "text": "Главная страница не помогала выбрать: чтобы найти букет, покупатель листал весь каталог."
+          },
+          {
+            "title": "Решение",
+            "text": "Две версии главной сравнили на восьми пользователях. В версии B бестселлеры стоят на первом экране."
+          },
+          {
+            "title": "Результат",
+            "text": "7 из 8 выбрали версию B: в ней нужный букет находят быстрее. Она внедрена, сайт и упаковка оформлены в одном стиле."
+          }
+        ],
+        "role": "Веб-дизайн, сборка в Webflow, A/B-тесты"
+      },
+      "en": {
+        "label": "Case · Web · E-commerce",
+        "platform": "Webflow website",
+        "lead": "An online flower shop in Spain: a bilingual website, brand identity and packaging. The homepage was chosen by a test, not by taste: 7 of 8 users preferred the version with a bestsellers block.",
+        "decisions": [
+          {
+            "title": "Problem",
+            "text": "The homepage did not help people choose: shoppers scrolled the whole catalogue to find a bouquet."
+          },
+          {
+            "title": "Solution",
+            "text": "Two homepage versions were compared with eight users. Version B puts the bestsellers on the first screen."
+          },
+          {
+            "title": "Result",
+            "text": "7 of 8 chose version B because the right bouquet is easier to find. It went live, with the website and packaging in one style."
+          }
+        ],
+        "role": "Web design, Webflow build, A/B tests"
+      },
+      "es": {
+        "label": "Caso · Web · E-commerce",
+        "platform": "Web en Webflow",
+        "lead": "Una tienda online de flores en España: web bilingüe, identidad de marca y packaging. La página de inicio se eligió con una prueba con usuarios, no por gusto: 7 de 8 usuarios prefirieron la versión con el bloque «Más vendidos».",
+        "decisions": [
+          {
+            "title": "Problema",
+            "text": "La página de inicio no ayudaba a elegir: el cliente recorría todo el catálogo para encontrar un ramo."
+          },
+          {
+            "title": "Solución",
+            "text": "Se compararon dos versiones de la home con ocho usuarios. La versión B muestra los más vendidos en la primera pantalla."
+          },
+          {
+            "title": "Resultado",
+            "text": "7 de 8 eligieron la versión B porque el ramo se encuentra antes. Es la que se publicó, con la web y el packaging en un mismo estilo."
+          }
+        ],
+        "role": "Diseño web, desarrollo en Webflow, tests A/B"
+      }
+    },
+    "tagline": {
+      "en": "flower shop",
+      "es": "floristería",
+      "ru": "цветочный магазин"
+    },
+    "draft": true
+  },
+  {
+    "slug": "art-cook",
+    "title": "Art Cook",
+    "categories": [
+      "brand",
+      "web"
+    ],
+    "year": 2021,
+    "type": "client",
+    "nameChanged": false,
+    "hasCase": true,
+    "live": "https://tanyaaisen07-uiux.github.io/art-cook/",
+    "liveKind": "site",
+    "cover": "/assets/img/covers/art-cook-mockup.webp",
+    "coverPos": "center",
+    "sites": [
+      "main",
+      "ru"
+    ],
+    "order": {
+      "main": 4,
+      "ru": 5
+    },
+    "summary": {
+      "en": "Brand identity from scratch and a website for a culinary school in Almaty.",
+      "es": "Identidad de marca desde cero y web para una escuela de cocina en Almaty.",
+      "ru": "Айдентика с нуля и сайт кулинарной школы в Алматы."
+    },
+    "case": {
+      "ru": {
+        "label": "Кейс · Бренд · Веб",
+        "platform": "Сайт и айдентика",
+        "lead": "Кулинарная школа в Алматы. Основатель пришёл за сайтом, но продавать было нечего: курсы и мастер-классы шли без программы и расписания. Сначала собрали предложение, потом бренд и сайт. Спрос на мастер-классы вырос примерно с 4 до 40 желающих в неделю.",
+        "decisions": [
+          {
+            "title": "Проблема",
+            "text": "Основатель пришёл за сайтом, но продавать было нечего: курсы и мастер-классы шли без программы и расписания."
+          },
+          {
+            "title": "Решение",
+            "text": "Курсы разделены по тематикам, мастер-классы вынесены в отдельный продукт. Появились календарь программ, подарочный сертификат, бренд и сайт."
+          },
+          {
+            "title": "Результат",
+            "text": "Спрос на мастер-классы вырос примерно с 4 до 40 желающих в неделю, занятия идут два раза в неделю. На курсы набираются группы до 10 человек в месяц."
+          }
+        ],
+        "baLabel": "От вайрфрейма к дизайну",
+        "baLead": "Передвиньте ползунок: та же страница курса в виде вайрфрейма и в финальном дизайне с новым брендом.",
+        "role": "Предложение, айдентика и сайт"
+      },
+      "en": {
+        "label": "Case · Brand · Web",
+        "platform": "Website and brand identity",
+        "lead": "A culinary school in Almaty. The founder came for a website, but there was nothing clear to sell: courses and masterclasses ran without a programme or a schedule. The offer came first, then the brand and the site. Masterclass demand grew from about 4 to about 40 interested customers a week.",
+        "decisions": [
+          {
+            "title": "Problem",
+            "text": "The founder came for a website, but there was nothing clear to sell: courses and masterclasses ran without a programme or a schedule."
+          },
+          {
+            "title": "Solution",
+            "text": "Courses grouped by theme, masterclasses turned into a separate product. A programme calendar, a gift voucher, the brand and the website followed."
+          },
+          {
+            "title": "Result",
+            "text": "Masterclass demand grew from about 4 to about 40 interested customers a week, with classes twice a week. Courses now fill groups of up to 10 people a month."
+          }
+        ],
+        "baLabel": "From wireframe to design",
+        "baLead": "Drag the slider: the same course page as a wireframe and as the final design with the new brand.",
+        "role": "Offer, brand identity and website"
+      },
+      "es": {
+        "label": "Caso · Marca · Web",
+        "platform": "Web e identidad de marca",
+        "lead": "Una escuela de cocina en Almaty. El fundador vino a por una web, pero no había una oferta clara que vender: los cursos y las masterclasses funcionaban sin programa ni calendario. Primero definimos la oferta, después la marca y la web. La demanda de masterclasses pasó de unas 4 a unas 40 personas interesadas por semana.",
+        "decisions": [
+          {
+            "title": "Problema",
+            "text": "El fundador vino a por una web, pero no había una oferta clara que vender: los cursos y las masterclasses funcionaban sin programa ni calendario."
+          },
+          {
+            "title": "Solución",
+            "text": "Cursos agrupados por temática y masterclasses como producto aparte. Después llegaron el calendario de programas, la tarjeta regalo, la marca y la web."
+          },
+          {
+            "title": "Resultado",
+            "text": "La demanda de masterclasses pasó de unas 4 a unas 40 personas interesadas por semana, con clases dos veces por semana. Los cursos llenan grupos de hasta 10 personas al mes."
+          }
+        ],
+        "baLabel": "Del wireframe al diseño",
+        "baLead": "Mueve el control: la misma página del curso como wireframe y como diseño final con la nueva marca.",
+        "role": "Oferta, identidad de marca y web"
+      }
+    },
+    "beforeAfter": [
+      {
+        "before": "/assets/img/art-cook/course-wireframe.webp",
+        "after": "/assets/img/art-cook/course-design.webp",
+        "ratio": "1166 / 971",
+        "frame": "browser",
+        "url": "art-cook / courses / essential-cooking",
+        "labels": {
+          "before": {
+            "en": "Wireframe",
+            "es": "Wireframe",
+            "ru": "Вайрфрейм"
+          },
+          "after": {
+            "en": "Design",
+            "es": "Diseño",
+            "ru": "Дизайн"
+          }
+        },
+        "title": {
+          "en": "Course page: from structure to brand",
+          "es": "Página del curso: de la estructura a la marca",
+          "ru": "Страница курса: от структуры к бренду"
+        },
+        "text": {
+          "en": "The structure came first: breadcrumbs, a photo slot, the key facts (duration, price, schedule), the programme by session and one booking button. The design kept that grid and added the brand: the logo, a terracotta accent on the facts and the call to action, and food photography that sells the class.",
+          "es": "Primero la estructura: migas de pan, hueco para la foto, los datos clave (duración, precio, horario), el programa por sesiones y un solo botón de reserva. El diseño mantuvo esa retícula y añadió la marca: el logotipo, un acento terracota en los datos y en la llamada a la acción, y una fotografía que vende la clase.",
+          "ru": "Сначала структура: хлебные крошки, место под фото, ключевые факты (длительность, цена, расписание), программа по занятиям и одна кнопка записи. Дизайн сохранил эту сетку и добавил бренд: логотип, терракотовый акцент на фактах и кнопке, фото, которое продаёт занятие."
+        }
+      }
+    ],
+    "tagline": {
+      "en": "culinary school",
+      "es": "escuela de cocina",
+      "ru": "кулинарная школа"
+    }
+  },
+  {
+    "slug": "kun",
+    "title": "Kün",
+    "categories": [
+      "brand",
+      "visual"
+    ],
+    "year": 2026,
+    "type": "concept",
+    "nameChanged": false,
+    "hasCase": true,
+    "live": "https://www.behance.net/gallery/257798145/Kuen-Coffee-Bakery-Brand-Identity",
+    "liveKind": "behance",
+    "cover": "/assets/img/covers/kun.webp",
+    "coverPos": "center",
+    "sites": [
+      "main",
+      "ru"
+    ],
+    "order": {
+      "main": 5,
+      "ru": 1
+    },
+    "summary": {
+      "en": "Coffee and bakery identity: logo, cup with a print-ready dieline, packaging, three posters and a Kazakh-Russian adaptation.",
+      "es": "Identidad de una cafetería y panadería: logotipo, vaso con troquel listo para imprenta, packaging, tres pósteres y adaptación kazajo-ruso.",
+      "ru": "Айдентика кофейни-пекарни: логотип, стакан с развёрткой под печать, упаковка, три постера и адаптация на казахский и русский."
+    },
+    "tagline": {
+      "en": "coffee & bakery",
+      "es": "café y panadería",
+      "ru": "кофейня и пекарня"
+    },
+    "case": {
+      "ru": {
+        "label": "Кейс · Айдентика · Печать",
+        "platform": "Айдентика, упаковка, постеры",
+        "role": "Логотип, система, носители, печатные макеты",
+        "lead": "Концепт кофейни и пекарни в Алматы. Знак строится на образе солнца над горизонтом: утро и первый кофе. Из одной формы и двух цветов собрана система: стакан, упаковка, постеры и адаптация на два языка.",
+        "mediaLabel": "Система в движении",
+        "mediaLead": "Логотип, стакан, упаковка и окно кофейни. От знака до готовых носителей.",
+        "decisions": [
+          {
+            "title": "Знак",
+            "text": "Полукруг с горизонтальными полосами читается как солнце и как пар над чашкой. Он работает в одном цвете, на крафте, на стакане и в круглой наклейке."
+          },
+          {
+            "title": "Система",
+            "text": "Два цвета: Pure Red #E8340C и Old Lace #FFF5E6. Полоса со стакана повторяется на рукаве, прогулочной версии и баннере, поэтому носители узнаются без логотипа."
+          },
+          {
+            "title": "Печать и два языка",
+            "text": "Развёртка стакана 350 мл с размерами, цветами и блоком согласования готова для типографии. Постер-оффер адаптирован на казахский и русский: оба языка одного кегля и начертания."
+          }
+        ]
+      },
+      "en": {
+        "label": "Case · Brand identity · Print",
+        "platform": "Identity, packaging, posters",
+        "role": "Logo, system, applications, print layouts",
+        "lead": "A concept coffee and bakery in Almaty. The mark is a sun over the horizon: morning and the first cup. One shape and two colours grew into a system: cup, packaging, posters and a two-language adaptation.",
+        "mediaLabel": "The system in motion",
+        "mediaLead": "Logo, cup, packaging and the shop window. From the mark to finished applications.",
+        "decisions": [
+          {
+            "title": "The mark",
+            "text": "A half circle with horizontal stripes reads as a sun and as steam over a cup. It works in one colour, on kraft, on a cup and in a round sticker."
+          },
+          {
+            "title": "The system",
+            "text": "Two colours: Pure Red #E8340C and Old Lace #FFF5E6. The stripe from the cup repeats on the sleeve, the takeaway version and the banner, so the pieces are recognisable without the logo."
+          },
+          {
+            "title": "Print and two languages",
+            "text": "A 350 ml cup dieline with dimensions, colours and an approval block, ready for the printer. The offer poster is adapted into Kazakh and Russian, both in the same size and style."
+          }
+        ]
+      },
+      "es": {
+        "label": "Caso · Identidad · Impresión",
+        "platform": "Identidad, packaging, pósteres",
+        "role": "Logotipo, sistema, aplicaciones, maquetas de impresión",
+        "lead": "Concepto de cafetería y panadería en Almaty. El símbolo es un sol sobre el horizonte: la mañana y el primer café. De una forma y dos colores nace un sistema: vaso, packaging, pósteres y una adaptación en dos idiomas.",
+        "mediaLabel": "El sistema en movimiento",
+        "mediaLead": "Logotipo, vaso, packaging y el escaparate. Del símbolo a las aplicaciones finales.",
+        "decisions": [
+          {
+            "title": "El símbolo",
+            "text": "Un semicírculo con rayas horizontales se lee como sol y como vapor sobre la taza. Funciona en un color, sobre kraft, en un vaso y en una pegatina redonda."
+          },
+          {
+            "title": "El sistema",
+            "text": "Dos colores: Pure Red #E8340C y Old Lace #FFF5E6. La raya del vaso se repite en la funda, en la versión para llevar y en el banner, así que las piezas se reconocen sin el logotipo."
+          },
+          {
+            "title": "Impresión y dos idiomas",
+            "text": "Troquel de vaso de 350 ml con medidas, colores y bloque de aprobación, listo para la imprenta. El póster de la oferta se adapta al kazajo y al ruso, con el mismo tamaño y estilo."
+          }
+        ]
+      }
+    },
+    "media": [
+      {
+        "src": "/assets/img/kun/kun-reel.mp4",
+        "poster": "/assets/img/kun/kun-reel-poster.webp",
+        "ratio": "16 / 9",
+        "caption": {
+          "ru": "Логотип, носители и окно кофейни",
+          "en": "Logo, applications and the shop window",
+          "es": "Logotipo, aplicaciones y escaparate"
+        }
+      },
+      {
+        "group": [
+          {
+            "src": "/assets/img/kun/kun-cup.webp",
+            "ratio": "1500 / 1172",
+            "caption": {
+              "ru": "Стакан и рукав из крафта",
+              "en": "Cup and kraft sleeve",
+              "es": "Vaso y funda de kraft"
+            }
+          },
+          {
+            "src": "/assets/img/kun/kun-flatlay.webp",
+            "ratio": "1400 / 1050",
+            "caption": {
+              "ru": "Пакет, наклейка, карточки",
+              "en": "Bag, sticker, cards",
+              "es": "Bolsa, pegatina, tarjetas"
+            }
+          }
+        ]
+      },
+      {
+        "src": "/assets/img/kun/kun-picnic.webp",
+        "ratio": "1400 / 1050",
+        "caption": {
+          "ru": "Версия для прогулки: полосатый стакан",
+          "en": "Takeaway version: the striped cup",
+          "es": "Versión para llevar: el vaso de rayas"
+        }
+      },
+      {
+        "src": "/assets/img/kun/kun-dieline.webp",
+        "ratio": "1216 / 880",
+        "caption": {
+          "ru": "Развёртка двухслойного стакана 350 мл под печать",
+          "en": "Print-ready dieline for a 350 ml double-wall cup",
+          "es": "Troquel listo para imprenta de un vaso de doble pared de 350 ml"
+        }
+      },
+      {
+        "group": [
+          {
+            "src": "/assets/img/kun/kun-poster-offer.webp",
+            "ratio": "1000 / 1413",
+            "caption": {
+              "ru": "Оффер: круассан к любому кофе",
+              "en": "The offer: a croissant with any coffee",
+              "es": "La oferta: un cruasán con cualquier café"
+            }
+          },
+          {
+            "src": "/assets/img/kun/kun-poster-hello.webp",
+            "ratio": "1000 / 1413",
+            "caption": {
+              "ru": "Приветствие и часы работы",
+              "en": "Welcome and opening hours",
+              "es": "Bienvenida y horario"
+            }
+          },
+          {
+            "src": "/assets/img/kun/kun-poster-kz-ru.webp",
+            "ratio": "1000 / 1413",
+            "caption": {
+              "ru": "Казахский и русский на равных",
+              "en": "Kazakh and Russian, equal weight",
+              "es": "Kazajo y ruso con el mismo peso"
+            }
+          }
+        ]
+      },
+      {
+        "src": "/assets/img/kun/kun-banner.webp",
+        "ratio": "1500 / 999",
+        "caption": {
+          "ru": "Оконный баннер 3:2",
+          "en": "Window banner 3:2",
+          "es": "Banner de escaparate 3:2"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "jewelry-visuals",
+    "title": "Jewelry Visuals",
+    "categories": [
+      "visual"
+    ],
+    "year": 2026,
+    "nameChanged": false,
+    "hasCase": true,
+    "cover": "/assets/img/covers/jewelry.webp",
+    "coverPos": "center",
+    "sites": [
+      "main",
+      "ru"
+    ],
+    "order": {
+      "main": 6,
+      "ru": 2
+    },
+    "summary": {
+      "en": "Jewelry retouching and AI compositing: real product photos turned into advertising scenes.",
+      "es": "Retoque de joyería y composición con IA: fotos reales de producto convertidas en escenas publicitarias.",
+      "ru": "Ретушь и композитинг украшений: реальные предметные фото превращены в рекламные сцены с AI-фоном."
+    },
+    "beforeAfter": [
+      {
+        "before": "/assets/img/jewelry/halo-before.webp",
+        "after": "/assets/img/jewelry/halo-after.webp",
+        "ratio": "1 / 1",
+        "title": {
+          "ru": "Кольцо с ореолом: ретушь и рекламный визуал",
+          "en": "Halo ring: retouching and advertising visual",
+          "es": "Anillo halo: retoque y visual publicitario"
+        },
+        "text": {
+          "ru": "Задача: превратить предметную съёмку на тёмном фоне в премиальный рекламный кадр. Сделано: вырезка и чистка изделия, ретушь металла и бриллианта, замена тёмных отражений, раздельная коррекция розового и белого золота, генерация фона и сведение сцены через AI, финальная доводка света, теней и цвета в Photoshop.",
+          "en": "Goal: turn a product shot on a dark background into a premium advertising image. Done: cut-out and cleanup, metal and diamond retouching, replacing dark reflections, separate correction of rose and white gold, AI background and scene compositing, final light, shadow and colour work in Photoshop.",
+          "es": "Objetivo: convertir una foto de producto sobre fondo oscuro en una imagen publicitaria premium. Hecho: recorte y limpieza, retoque del metal y del diamante, sustitución de reflejos oscuros, corrección separada del oro rosa y blanco, fondo y composición con IA, ajuste final de luz, sombras y color en Photoshop."
+        }
+      },
+      {
+        "before": "/assets/img/jewelry/topaz-before.webp",
+        "after": "/assets/img/jewelry/topaz-after.webp",
+        "ratio": "4 / 5",
+        "title": {
+          "ru": "Кольцо с топазами: перенос в студийную сцену",
+          "en": "Topaz ring: moved into a studio scene",
+          "es": "Anillo de topacios: traslado a una escena de estudio"
+        },
+        "text": {
+          "ru": "Задача: перенести кольцо с ткани в студийную сцену с постаментом и сохранить тёплый направленный свет. Сделано: вырезка изделия, цветовое сведение кольца со сценой, генерация фона через AI, имитация малой глубины резкости, контактная и падающая тени, финальная доводка в Photoshop.",
+          "en": "Goal: move the ring from fabric into a studio scene with a pedestal while keeping the warm directional light. Done: cut-out, colour matching with the scene, AI background, shallow depth of field, contact and cast shadows, final work in Photoshop.",
+          "es": "Objetivo: llevar el anillo de la tela a una escena de estudio con pedestal manteniendo la luz cálida direccional. Hecho: recorte, ajuste de color con la escena, fondo con IA, poca profundidad de campo, sombras de contacto y proyectadas, ajuste final en Photoshop."
+        }
+      }
+    ],
+    "case": {
+      "ru": {
+        "label": "Кейс · Ретушь · AI-композитинг",
+        "lead": "Ретушь и композитинг ювелирных изделий. Реальные предметные фото переношу в рекламные сцены: AI-фон, сведение по свету, теням и цвету в Photoshop.",
+        "platform": "Photoshop + AI",
+        "mediaLabel": "Анимация",
+        "mediaLead": "Тёмная предметная съёмка превращается в рекламный кадр. Ниже можно сравнить сами кадры.",
+        "role": "Ретушь, композитинг, свет и цвет"
+      },
+      "en": {
+        "label": "Case · Retouching · AI compositing",
+        "lead": "Jewelry retouching and compositing. Real product photos moved into advertising scenes: AI backgrounds, light, shadow and colour matched in Photoshop.",
+        "platform": "Photoshop + AI",
+        "mediaLabel": "Motion",
+        "mediaLead": "A dark product shot turns into an advertising image. Compare the frames yourself below.",
+        "role": "Retouching, compositing, light and colour"
+      },
+      "es": {
+        "label": "Caso · Retoque · Composición con IA",
+        "lead": "Retoque y composición de joyería. Fotos reales de producto llevadas a escenas publicitarias: fondos con IA, luz, sombras y color ajustados en Photoshop.",
+        "platform": "Photoshop + IA",
+        "mediaLabel": "Movimiento",
+        "mediaLead": "Una foto de producto oscura se convierte en una imagen publicitaria. Compara los fotogramas abajo.",
+        "role": "Retoque, composición, luz y color"
+      }
+    },
+    "metaKeys": [
+      "visual"
+    ],
+    "tagline": {
+      "en": "jewelry retouching",
+      "es": "retoque de joyería",
+      "ru": "ретушь украшений"
+    },
+    "media": [
+      {
+        "src": "/assets/img/jewelry/halo-slider.mp4",
+        "ratio": "1 / 1",
+        "caption": {
+          "ru": "Кольцо до и после: фон заменён на шёлк и каменный подиум",
+          "en": "The ring before and after: the background becomes silk and a stone podium",
+          "es": "El anillo antes y después: el fondo pasa a seda y pedestal de piedra"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "design-smile",
+    "title": "Design Smile",
+    "categories": [
+      "brand",
+      "web"
+    ],
+    "year": 2021,
+    "type": "concept",
+    "nameChanged": false,
+    "hasCase": true,
+    "live": "https://www.behance.net/gallery/117576527/Design-Smile-Dental-Clinic-Website-UIUX",
+    "liveKind": "behance",
+    "cover": "/assets/img/covers/design-smile.webp",
+    "coverPos": "center",
+    "sites": [
+      "main",
+      "ru"
+    ],
+    "order": {
+      "main": 7,
+      "ru": 4
+    },
+    "summary": {
+      "en": "Dental clinic concept: logo, brand style, merch and a responsive website.",
+      "es": "Concepto de clínica dental: logotipo, estilo de marca, merchandising y web responsive.",
+      "ru": "Концепт стоматологической клиники: логотип, фирменный стиль, мерч и адаптивный сайт."
+    },
+    "tagline": {
+      "en": "dental clinic",
+      "es": "clínica dental",
+      "ru": "стоматология"
+    },
+    "case": {
+      "ru": {
+        "label": "Кейс · Логотип · Сайт",
+        "platform": "Айдентика и сайт",
+        "role": "Логотип, фирменный стиль, UI/UX",
+        "lead": "Концепт клиники. Задача: чистый и дружелюбный образ, который вызывает доверие и приводит к записи на консультацию.",
+        "mediaLabel": "Сайт и фирменный стиль",
+        "mediaLead": "Главный экран, блок услуг и носители бренда.",
+        "decisions": [
+          {
+            "title": "Образ",
+            "text": "Спокойная бирюзовая палитра, крупная типографика и уверенная улыбка на главном экране говорят о заботе и профессионализме."
+          },
+          {
+            "title": "Сайт",
+            "text": "Заметные контакты и кнопка «Записаться на консультацию» ведут пользователя к главному действию. Макеты для десктопа и мобильных собраны в Figma."
+          },
+          {
+            "title": "Носители",
+            "text": "Логотип с зубом и улыбкой перенесён на футболку, бейдж, визитки и значки, чтобы знак работал вне экрана."
+          }
+        ]
+      },
+      "en": {
+        "label": "Case · Logo · Website",
+        "platform": "Identity and website",
+        "role": "Logo, brand style, UI/UX",
+        "lead": "A concept for a clinic. The goal: a clean, friendly look that builds trust and leads to a consultation booking.",
+        "mediaLabel": "Website and brand style",
+        "mediaLead": "The hero screen, the services block and brand applications.",
+        "decisions": [
+          {
+            "title": "The look",
+            "text": "A calm turquoise palette, large type and a confident smile on the first screen signal care and professionalism."
+          },
+          {
+            "title": "The website",
+            "text": "Visible contacts and a clear Book a consultation button lead users to the main action. Desktop and mobile layouts are built in Figma."
+          },
+          {
+            "title": "Applications",
+            "text": "The tooth-and-smile logo moves onto a t-shirt, a badge, business cards and buttons so the mark works off screen."
+          }
+        ]
+      },
+      "es": {
+        "label": "Caso · Logotipo · Web",
+        "platform": "Identidad y web",
+        "role": "Logotipo, estilo de marca, UI/UX",
+        "lead": "Un concepto de clínica. El objetivo: una imagen limpia y amable que genere confianza y lleve a reservar una consulta.",
+        "mediaLabel": "Web y estilo de marca",
+        "mediaLead": "La pantalla principal, el bloque de servicios y las aplicaciones de marca.",
+        "decisions": [
+          {
+            "title": "La imagen",
+            "text": "Una paleta turquesa tranquila, tipografía grande y una sonrisa segura en la primera pantalla transmiten cuidado y profesionalidad."
+          },
+          {
+            "title": "La web",
+            "text": "Contactos visibles y un botón claro de reservar consulta llevan al usuario a la acción principal. Los diseños de escritorio y móvil están en Figma."
+          },
+          {
+            "title": "Aplicaciones",
+            "text": "El logotipo de diente y sonrisa pasa a una camiseta, una acreditación, tarjetas y chapas para que el símbolo funcione fuera de la pantalla."
+          }
+        ]
+      }
+    },
+    "media": [
+      {
+        "src": "/assets/img/design-smile/ds-site.webp",
+        "ratio": "1500 / 996",
+        "caption": {
+          "ru": "Главный экран на десктопе",
+          "en": "Desktop hero screen",
+          "es": "Pantalla principal en escritorio"
+        }
+      },
+      {
+        "src": "/assets/img/design-smile/ds-services.webp",
+        "ratio": "1140 / 687",
+        "caption": {
+          "ru": "Блок рекомендованных услуг",
+          "en": "Recommended services block",
+          "es": "Bloque de servicios recomendados"
+        }
+      },
+      {
+        "src": "/assets/img/design-smile/ds-brand.webp",
+        "ratio": "1500 / 982",
+        "caption": {
+          "ru": "Мерч: футболка, бейдж, визитки, значки",
+          "en": "Merch: t-shirt, badge, cards, buttons",
+          "es": "Merchandising: camiseta, acreditación, tarjetas, chapas"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "fabulous-teo",
+    "title": "Fabulous · Teo",
+    "categories": [
+      "visual"
+    ],
+    "year": 2026,
+    "type": "concept",
+    "nameChanged": false,
+    "hasCase": true,
+    "cover": "/assets/img/covers/fabulous-teo.webp",
+    "coverPos": "center",
+    "sites": [
+      "main",
+      "ru"
+    ],
+    "order": {
+      "main": 8,
+      "ru": 3
+    },
+    "summary": {
+      "ru": "Рекламные креативы для приложения утренних привычек: баннер 16:9 и сторис 9:16.",
+      "en": "Ad creatives for a morning-habits app: a 16:9 banner and 9:16 Stories.",
+      "es": "Creatividades para una app de hábitos matutinos: banner 16:9 y Stories 9:16."
+    },
+    "tagline": {
+      "en": "ad creatives",
+      "es": "creatividades",
+      "ru": "рекламные креативы"
+    },
+    "case": {
+      "ru": {
+        "label": "Кейс · Реклама",
+        "platform": "Meta Ads, сайт",
+        "role": "Концепты, креативы, адаптация форматов",
+        "lead": "Тестовые креативы для приложения утренних привычек в двух форматах: баннер для сайта 16:9 и сторис 9:16. Героем стал кот Тэо.",
+        "decisions": [
+          {
+            "title": "Идея",
+            "text": "Один крупный кадр и короткое обещание: «Even Teo stretches every morning»."
+          },
+          {
+            "title": "Цвет",
+            "text": "Кнопка и акценты в голубом Glacier #7FB5C5, он перекликается с изголовьем кровати на фото."
+          },
+          {
+            "title": "Форматы",
+            "text": "Баннер 1920×1080 и сторис 1080×1920. Заголовок и кнопка читаются в обоих форматах."
+          }
+        ],
+        "mediaLabel": "Форматы",
+        "mediaLead": "Один сюжет в двух форматах: горизонтальный баннер для сайта и вертикальные Stories. Сетка, шрифт и кнопка остаются теми же, меняется только композиция."
+      },
+      "en": {
+        "label": "Case · Advertising",
+        "platform": "Meta Ads, website",
+        "role": "Concepts, creatives, format adaptation",
+        "lead": "Test ad creatives for a morning-habits app in two formats: a 16:9 web banner and 9:16 Stories. The hero is Teo the cat.",
+        "decisions": [
+          {
+            "title": "Idea",
+            "text": "One large photo and a short promise: \"Even Teo stretches every morning\"."
+          },
+          {
+            "title": "Color",
+            "text": "The button and accents use the light blue Glacier #7FB5C5, which echoes the headboard in the photo."
+          },
+          {
+            "title": "Formats",
+            "text": "A 1920×1080 banner and 1080×1920 Stories. The headline and button stay readable in both."
+          }
+        ],
+        "mediaLabel": "Formats",
+        "mediaLead": "One idea in two formats: a landscape banner for the web and vertical Stories. The grid, type and button stay the same; only the composition changes."
+      },
+      "es": {
+        "label": "Caso · Publicidad",
+        "platform": "Meta Ads, web",
+        "role": "Conceptos, creatividades, adaptación de formatos",
+        "lead": "Creatividades de prueba para una app de hábitos matutinos en dos formatos: banner web 16:9 y Stories 9:16. El protagonista es el gato Teo.",
+        "decisions": [
+          {
+            "title": "Idea",
+            "text": "Una foto grande y una promesa corta: \"Even Teo stretches every morning\"."
+          },
+          {
+            "title": "Color",
+            "text": "El botón y los acentos usan el azul claro Glacier #7FB5C5, que enlaza con el cabecero de la foto."
+          },
+          {
+            "title": "Formatos",
+            "text": "Un banner 1920×1080 y Stories 1080×1920. El titular y el botón se leen bien en ambos."
+          }
+        ],
+        "mediaLabel": "Formatos",
+        "mediaLead": "Una idea en dos formatos: banner horizontal para la web y Stories verticales. La retícula, la tipografía y el botón se mantienen; solo cambia la composición."
+      }
+    },
+    "media": [
+      {
+        "src": "/assets/img/teo/ad2-1920x1080.webp",
+        "ratio": "16 / 9",
+        "caption": {
+          "ru": "Горизонтальный формат 1920×1080",
+          "en": "Landscape, 1920×1080",
+          "es": "Horizontal, 1920×1080"
+        }
+      },
+      {
+        "group": [
+          {
+            "src": "/assets/img/teo/ad2-1080x1920.webp",
+            "ratio": "9 / 16",
+            "caption": {
+              "ru": "Stories, 1080×1920",
+              "en": "Stories, 1080×1920",
+              "es": "Stories, 1080×1920"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
