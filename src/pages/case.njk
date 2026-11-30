@@ -176,7 +176,7 @@ eleventyComputed:
   {%- endif %}
 
   {%- if c.decisions %}
-  <section class="container case__section" aria-labelledby="dec-label">
+  <section class="container case__section case__section--last" aria-labelledby="dec-label">
     <div class="case__grid">
       <p class="mono accent case__side" id="dec-label">{{ "03" if (item.media and item.beforeAfter) else "02" }} · {{ t.case.decisionsLabel }}</p>
       <p class="case__statement">{{ t.case.decisionsLead }}</p>
