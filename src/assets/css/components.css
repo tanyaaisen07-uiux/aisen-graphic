@@ -121,7 +121,7 @@ body.menu-open .logo { transform: none !important; }
   gap: var(--space-4);
   min-height: 44px;
   padding: 0.5rem 0.5rem 0.5rem 1.5rem;
-  border-radius: var(--radius-pill);
+  border-radius: 8px; /* сдержанное скругление вместо pill, под редакционную типографику */
   border: 0;
   font-weight: 600;
   font-size: var(--fs-small);
@@ -129,8 +129,9 @@ body.menu-open .logo { transform: none !important; }
   white-space: nowrap;
   transition: background var(--dur-fast), color var(--dur-fast);
 }
-.btn__icon { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: var(--radius-pill); transition: transform var(--dur-base) var(--ease-out); }
-.btn:hover .btn__icon { transform: rotate(-45deg); }
+.btn__icon { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 4px; transition: background var(--dur-fast), color var(--dur-fast); }
+.btn__icon svg { transition: transform var(--dur-base) var(--ease-out); }
+.btn:hover .btn__icon svg { transform: rotate(-45deg); }
 .btn--lg { font-size: 1.125rem; padding: 0.625rem 0.625rem 0.625rem 2rem; }
 .btn--lg .btn__icon { width: 3.25rem; height: 3.25rem; }
 .btn--dark { background: var(--graphite); color: var(--milk); }
