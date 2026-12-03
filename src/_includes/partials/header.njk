@@ -12,10 +12,10 @@
 
     <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
       <ul class="site-nav__list">
-        <li><a class="site-nav__link" href="{{ home }}work/"{% if page.url.startsWith(home + 'work/') %} aria-current="page"{% endif %}>[ {{ t.nav.work }} ]</a></li>
-        <li><a class="site-nav__link" href="{{ anchorHome }}#expertise">[ {{ t.nav.expertise }} ]</a></li>
-        <li><a class="site-nav__link" href="{{ anchorHome }}#studio">[ {{ t.nav.studio }} ]</a></li>
-        <li><a class="site-nav__link" href="{{ home }}contact/"{% if page.url.startsWith(home + 'contact/') %} aria-current="page"{% endif %}>[ {{ t.nav.contact }} ]</a></li>
+        <li><a class="site-nav__link" href="{{ home }}work/"{% if page.url.startsWith(home + 'work/') %} aria-current="page"{% endif %}>{{ t.nav.work }}</a></li>
+        <li><a class="site-nav__link" href="{{ anchorHome }}#expertise">{{ t.nav.expertise }}</a></li>
+        <li><a class="site-nav__link" href="{{ anchorHome }}#studio">{{ t.nav.studio }}</a></li>
+        <li><a class="site-nav__link" href="{{ home }}contact/"{% if page.url.startsWith(home + 'contact/') %} aria-current="page"{% endif %}>{{ t.nav.contact }}</a></li>
       </ul>
       {%- if site.langSwitch.length > 1 %}
       <div class="lang-switch" role="group" aria-label="Language">

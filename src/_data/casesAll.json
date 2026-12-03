@@ -336,7 +336,7 @@
   },
   {
     "slug": "lumia",
-    "title": "LUMIA",
+    "title": "LUMIA Flores",
     "categories": [
       "brand",
       "web"
@@ -436,9 +436,9 @@
       "ru": "цветочный магазин"
     },
     "listType": {
-      "ru": "Айдентика и упаковка",
-      "en": "Identity & Packaging",
-      "es": "Identidad y packaging"
+      "ru": "Айдентика · Упаковка",
+      "en": "Brand Identity · Packaging",
+      "es": "Identidad de marca · Packaging"
     },
     "media": [
       {
@@ -626,9 +626,9 @@
       "ru": "кулинарная школа"
     },
     "listType": {
-      "ru": "Цифровой дизайн",
-      "en": "Digital Design",
-      "es": "Diseño digital"
+      "ru": "Айдентика",
+      "en": "Brand Identity",
+      "es": "Identidad de marca"
     },
     "media": [
       {
@@ -867,9 +867,9 @@
       }
     ],
     "listType": {
-      "ru": "Айдентика",
-      "en": "Brand Identity",
-      "es": "Identidad de marca"
+      "ru": "Айдентика · Упаковка",
+      "en": "Brand Identity · Packaging",
+      "es": "Identidad de marca · Packaging"
     }
   },
   {
@@ -974,9 +974,9 @@
       }
     ],
     "listType": {
-      "ru": "Арт-дирекшн",
-      "en": "Art Direction",
-      "es": "Dirección de arte"
+      "ru": "Арт-дирекшн · Предметный визуал",
+      "en": "Art Direction · Product Visuals",
+      "es": "Dirección de arte · Visual de producto"
     }
   },
   {
@@ -1010,9 +1010,9 @@
       "es": "fichas para marketplaces"
     },
     "listType": {
-      "ru": "Карточки товаров",
-      "en": "Product Cards",
-      "es": "Fichas de producto"
+      "ru": "E-commerce · Инфографика",
+      "en": "E-commerce · Infographics",
+      "es": "E-commerce · Infografía"
     },
     "case": {
       "ru": {
@@ -1322,9 +1322,9 @@
       }
     ],
     "listType": {
-      "ru": "Визуальная айдентика",
-      "en": "Visual Identity",
-      "es": "Identidad visual"
+      "ru": "Айдентика · Типографика",
+      "en": "Brand Identity · Typography",
+      "es": "Identidad de marca · Tipografía"
     }
   },
   {

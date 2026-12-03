@@ -69,14 +69,14 @@ export default {
     }
   },
   graphic: {
-    cases: ["kun", "jewelry-visuals", "lumia", "marketplace-visuals", "design-smile", "art-cook"],
+    cases: ["kun", "lumia", "jewelry-visuals", "marketplace-visuals", "art-cook", "design-smile"],
     tab: "visual",
     tabs: ["visual", "brand"],
     caps: [0, 5, 6],
     copy: {
       en: {
         role: "Graphic Designer",
-        intro: "Brand identity, packaging, ad creatives and e-commerce visuals. I build graphic systems for brands and product galleries for marketplaces. I use AI to explore ideas and finish the final design by hand in Figma and Photoshop."
+        intro: "Brand identity, packaging and commercial graphics for brands and e-commerce."
       },
       es: {
         role: "Diseñadora gráfica",
@@ -84,7 +84,7 @@ export default {
       },
       ru: {
         role: "Графический дизайнер",
-        intro: "Айдентика, упаковка, рекламные креативы и визуал для e-commerce. Создаю графические системы для брендов и товарные галереи для маркетплейсов. Использую AI для поиска идей и довожу финальный дизайн вручную в Figma и Photoshop."
+        intro: "Айдентика, упаковка и коммерческая графика для брендов и e-commerce."
       }
     }
   }

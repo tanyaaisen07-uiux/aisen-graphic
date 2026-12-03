@@ -3,7 +3,7 @@
   "skip": "Skip to content",
   "nav": {
     "work": "Work",
-    "expertise": "Expertise",
+    "expertise": "Services",
     "studio": "Studio",
     "contact": "Contact",
     "menu": "Menu",
@@ -40,12 +40,12 @@
     "demo": "Open demo ↗"
   },
   "home": {
-    "title": "Aisen Studio · Brand, Web & Product Designer",
-    "description": "Aisen Studio: brand identity, websites and digital products. Custom design, no templates.",
-    "label": "Independent studio by Tania Aisen",
+    "title": "Aisen Studio · Graphic & Brand Design",
+    "description": "Brand identity, packaging and commercial graphics for brands and e-commerce.",
+    "label": "AISEN STUDIO · GRAPHIC DESIGN",
     "titleLines": [
-      "Design with purpose.",
-      "Build with clarity."
+      "Brand and graphics",
+      "that sell."
     ],
     "role": "Brand identity, websites and digital products for small businesses and online schools",
     "words": [
@@ -67,7 +67,7 @@
       }
     ],
     "intro": "From the first logo to a website that brings in bookings and orders. Custom design, no templates.",
-    "toWork": "Selected work",
+    "toWork": "View work",
     "shapeLabel": "Change the shape",
     "caps": [
       "Brand identity",
@@ -79,8 +79,9 @@
       "Retouching & packaging"
     ],
     "capsLabel": "Capabilities",
-    "workTitle": "Selected work",
-    "forPrefix": "Portfolio for "
+    "workTitle": "Work",
+    "forPrefix": "Portfolio for ",
+    "byline": "Graphic Designer · Tania Aisen"
   },
   "expertise": {
     "label": "Expertise",
@@ -160,11 +161,11 @@
   },
   "studio": {
     "label": "Studio · Founder & designer",
-    "statement": "Aisen Studio is a small independent practice. One designer from brief to launch: brand, website and product interface speak the same language, and every decision has a business reason behind it.",
+    "statement": "Aisen Studio is an independent graphic and brand design studio.",
     "note": "Before design: more than ten years in finance. Numbers, processes and margins are part of how the work is shaped.",
     "caption": "Tania Aisen · Spain",
     "portraitAlt": "Portrait of Tania Aisen",
-    "workWithMe": "[ Work with me ]",
+    "workWithMe": "Start a project →",
     "steps": [
       {
         "title": "Understand",
@@ -188,19 +189,15 @@
       {
         "years": "2021 - Present",
         "place": "Aisen Studio",
-        "role": "Web & UI/UX Designer"
-      },
-      {
-        "years": "2021 - 2026",
-        "place": "Ella",
-        "role": "Product Designer, UI/UX Designer"
+        "role": "Graphic & Brand Designer"
       },
       {
         "years": "2004 - 2019",
         "place": "Finance",
         "role": "Finance Manager, Chief Accountant"
       }
-    ]
+    ],
+    "statementMore": "I create brand identity, packaging and commercial graphics for brands and e-commerce. Before design I spent 15 years in finance, so every visual decision is checked against a business goal: what it does for sales."
   },
   "contact": {
     "label": "Contact",
@@ -302,31 +299,39 @@
     }
   },
   "tools": {
-    "label": "Tool stack",
+    "label": "Tools",
     "rows": [
       {
-        "title": "Design",
+        "title": "",
         "items": [
           "Figma",
           "Photoshop",
           "Illustrator",
           "Midjourney"
         ]
-      },
+      }
+    ]
+  },
+  "services": {
+    "label": "Services",
+    "groups": [
       {
-        "title": "Web build",
+        "title": "Branding",
         "items": [
-          "Webflow",
-          "Framer",
-          "Tilda",
-          "HTML & CSS"
+          "Brand identity",
+          "Logos and visual systems",
+          "Packaging",
+          "Brand guidelines"
         ]
       },
       {
-        "title": "AI prototyping",
+        "title": "Graphic design",
         "items": [
-          "Claude Code",
-          "Cursor"
+          "Ad creatives",
+          "Product cards and infographics",
+          "Marketplace visuals",
+          "Retouching and compositing",
+          "Print materials"
         ]
       }
     ]

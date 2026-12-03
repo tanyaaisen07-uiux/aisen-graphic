@@ -34,18 +34,10 @@ eleventyComputed:
 
   <div class="hero__bottom">
     <div class="hero__main">
-      <p class="hero__role">{{ copy.role or t.home.role }}</p>
-      <div class="hero__words">
-        {%- for w in t.home.words %}{% if w.tab in entry.tabs %}
-        <a class="pill-word" href="#expertise" data-tab-link="{{ w.tab }}">{{ w.label }}</a>
-        {%- endif %}{% endfor %}
-      </div>
+      <p class="hero__role">{{ copy.intro or t.home.intro }}</p>
+      <p class="hero__byline mono mono--plain soft">{{ t.home.byline }}</p>
     </div>
     <div class="hero__side">
-      {%- set introText = copy.intro or t.home.intro -%}
-      {%- set introParts = introText.split(". ") -%}
-      {#- На телефоне показываем только первое предложение, чтобы первый экран был короче -#}
-      <p class="hero__intro">{{ introParts[0] }}{% if introParts.length > 1 %}.<span class="hero__intro-more"> {{ introParts.slice(1).join(". ") }}</span>{% endif %}</p>
       <a class="btn btn--dark" href="#work" data-track="cta_click" data-track-label="hero_selected_work">{{ t.home.toWork }}
         <span class="btn__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v12M3 9l5 5 5-5"/></svg></span>
       </a>
@@ -53,62 +45,49 @@ eleventyComputed:
   </div>
 </section>
 
-{#- 2. Плашка компетенций -#}
-<section class="container" aria-label="{{ t.home.capsLabel }}">
-  <ul class="caps" style="--n: {{ entry.caps.length }}">
-    {%- for i in entry.caps %}
-    <li class="cap"><span class="cap__num mono">0{{ loop.index }}</span><span class="cap__label">{{ t.home.caps[i] }}</span></li>
+{#- 2. Работы: сетка обложек, картинки видны сразу, кликается вся карточка -#}
+<section class="section container" id="work" aria-labelledby="work-title">
+  <header class="section__head">
+    <h2 class="section__title" id="work-title">{{ t.home.workTitle }}</h2>
+  </header>
+  <ul class="works" role="list">
+    {%- for item in cases %}
+    {%- set href = (home + "work/" + item.slug + "/") if item.hasCase else item.live %}
+    {%- set kind %}{% if item.listType %}{{ item.listType[lang] }}{% else %}{% for c in (item.metaKeys or item.categories) %}{{ t.catMeta[c] }}{% if not loop.last %} · {% endif %}{% endfor %}{% endif %}{% endset %}
+    <li class="work-card">
+      <a class="work-card__link" href="{{ href }}"{% if not item.hasCase %} target="_blank" rel="noopener"{% endif %}
+         data-track="{{ 'project_open' if item.hasCase else 'live_demo_open' }}" data-track-label="{{ item.slug }}">
+        <div class="work-card__media" style="view-transition-name: cover-{{ item.slug }}">
+          <img src="{{ item.cover }}" alt="{{ item.title }}" loading="{{ 'eager' if loop.index <= 2 else 'lazy' }}" decoding="async" width="1600" height="1000" style="object-position: {{ item.coverPos }}">
+        </div>
+        <div class="work-card__body">
+          <h3 class="work-card__title">{{ item.title }}</h3>
+          <p class="work-card__meta mono mono--plain soft"><span>{{ kind }}</span><span>{{ item.year }}</span></p>
+        </div>
+      </a>
+    </li>
     {%- endfor %}
   </ul>
 </section>
 
-{#- 3. Selected work: список + крупное превью (desktop), карточки (mobile) -#}
-<section class="section container" id="work" aria-labelledby="work-title">
-  <header class="section__head">
-    <h2 class="section__title" id="work-title">{{ t.home.workTitle }} <span class="section__count mono mono--plain">(0{{ cases.length }})</span></h2>
-    <a class="mono link-plain" href="{{ home }}work/">{{ t.links.allWork }}</a>
-  </header>
-
-  {% set filterable = false %}{% include "partials/project-list.njk" %}
-</section>
-
-{#- 4. Экспертиза: три вкладки -#}
+{#- 3. Услуги: две колонки, без вкладок -#}
 <section class="section section--dark" id="expertise" aria-labelledby="expertise-label">
   <div class="container">
-    <h2 class="section__title section__title--dark" id="expertise-label">{{ t.expertise.label }}</h2>
-    <div class="expertise" data-tabs>
-      <div class="expertise__tabs" role="tablist" aria-labelledby="expertise-label">
-        {%- for key in entry.tabs %}{% for tab in t.expertise.tabs %}{% if tab.key == key %}
-        <button class="expertise__tab" type="button" role="tab" id="tab-{{ tab.key }}" aria-controls="panel-{{ tab.key }}"
-                aria-selected="{{ 'true' if key == entry.tabs[0] else 'false' }}" tabindex="{{ '0' if key == entry.tabs[0] else '-1' }}" data-tab="{{ tab.key }}">
-          <span class="expertise__num mono mono--plain">0{{ entry.tabs.indexOf(key) + 1 }}</span>
-          <span class="expertise__title">{{ tab.title }}</span>
-        </button>
-        {%- endif %}{% endfor %}{% endfor %}
-      </div>
-      {%- for key in entry.tabs %}{% for tab in t.expertise.tabs %}{% if tab.key == key %}
-      {%- set first = (key == entry.tabs[0]) %}
-      <div class="expertise__panel" role="tabpanel" id="panel-{{ tab.key }}" aria-labelledby="tab-{{ tab.key }}" tabindex="0"{% if not first %} hidden{% endif %}>
-        <p class="expertise__lead">{{ tab.lead }}</p>
-        <ul class="expertise__items">
-          {%- for it in tab.items %}<li>{{ it }}</li>{% endfor %}
+    <h2 class="section__title section__title--dark" id="expertise-label">{{ t.services.label }}</h2>
+    <div class="services">
+      {%- for g in t.services.groups %}
+      <div class="services__group">
+        <h3 class="services__title"><span class="mono mono--plain accent">0{{ loop.index }}</span> {{ g.title }}</h3>
+        <ul class="services__items" role="list">
+          {%- for it in g.items %}<li>{{ it }}</li>{% endfor %}
         </ul>
-        <p class="mono on-dark-soft">{{ t.expertise.related }}</p>
-        <div class="expertise__projects">
-          {%- for slug in tab.projects %}
-          {%- for item in cases %}{% if item.slug == slug %}
-          {%- set href = (home + "work/" + item.slug + "/") if item.hasCase else item.live %}
-          <a class="chip chip--dark" href="{{ href }}"{% if not item.hasCase %} target="_blank" rel="noopener"{% endif %}>{{ item.title }} ↗</a>
-          {%- endif %}{% endfor %}
-          {%- endfor %}
-        </div>
       </div>
-      {%- endif %}{% endfor %}{% endfor %}
+      {%- endfor %}
     </div>
   </div>
 </section>
 
-{#- 5. Студия: портрет, текст, сноска, шаги -#}
+{#- 4. Студия: портрет, текст, сноска, шаги -#}
 <section class="section container" id="studio" aria-labelledby="studio-label">
   <div class="studio">
     {#- Фото основателя: только здесь, не на первом экране -#}
@@ -118,11 +97,10 @@ eleventyComputed:
     </figure>
     <div class="studio__text">
       <p class="mono soft" id="studio-label">{{ t.studio.label }}</p>
-      <p class="studio__statement">{{ t.studio.statement }}<sup class="mono mono--plain accent">1</sup></p>
+      <p class="studio__statement">{{ t.studio.statement }}</p>
       {%- if t.studio.statementMore %}
       <p class="studio__more">{{ t.studio.statementMore }}</p>
       {%- endif %}
-      <p class="studio__note mono mono--plain soft"><span class="accent">1</span> {{ t.studio.note }}</p>
       <div class="xp" aria-label="{{ t.studio.xpLabel }}">
         {%- for x in t.studio.xp %}
         <p class="xp__row"><span class="mono mono--plain soft">{{ x.years }}</span><span><strong>{{ x.place }}</strong> · {{ x.role }}</span></p>
@@ -131,30 +109,12 @@ eleventyComputed:
       <a class="mono link-plain" href="{{ home }}contact/">{{ t.studio.workWithMe }}</a>
     </div>
   </div>
-  <ol class="steps">
-    {%- for step in t.studio.steps %}
-    <li class="step reveal">
-      <span class="mono mono--plain accent">0{{ loop.index }}</span>
-      <h3 class="step__title">{{ step.title }}</h3>
-      <p class="soft">{{ step.text }}</p>
-    </li>
-    {%- endfor %}
-  </ol>
 
-  {#- Инструменты -#}
-  <div class="tools" id="tools">
-    <p class="mono soft tools__label">{{ t.tools.label }}</p>
-    {%- for row in t.tools.rows %}
-    <div class="tools__row reveal">
-      <span class="mono mono--plain accent">0{{ loop.index }}</span>
-      <span class="tools__title">{{ row.title }}</span>
-      <span class="tools__chips">{% for it in row.items %}<span class="tool">{{ it }}</span>{% endfor %}</span>
-    </div>
-    {%- endfor %}
-  </div>
+  {#- Инструменты: одна строка -#}
+  <p class="tools-line"><span class="mono soft">{{ t.tools.label }}</span><span>{{ t.tools.rows[0].items | join(" · ") }}</span></p>
 </section>
 
-{#- 6. Финальный экран: Contact -#}
+{#- 5. Финальный экран: Contact -#}
 <section class="contact-band" aria-labelledby="contact-title">
   <div class="container contact-band__grid">
     <div class="contact-band__main">

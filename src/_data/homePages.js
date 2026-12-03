@@ -21,7 +21,8 @@ export default site.languages.map((lang) => ({
   lang,
   profile: "graphic",
   url: `/${site.seg[lang]}/`,
-  cases: pick(g.cases),
+  // Порядок задан вручную в profiles.graphic.cases (сильные работы первыми), без сортировки по годам
+  cases: g.cases.map((slug) => cases.find((c) => c.slug === slug)).filter(Boolean),
   tabs: g.tabs,
   caps: g.caps,
   copy: g.copy[lang] || {},
