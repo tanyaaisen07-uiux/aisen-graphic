@@ -34,7 +34,7 @@ const variants = {
   ru: {
     variant: "ru",
     languages: ["ru", "en"],
-    seg: { ru: "ru", en: "ru/en" }, // английская версия лежит внутри русского сайта, без Испании
+    seg: { ru: "ru", en: "en" }, // английская версия: /en/ (без Испании); старые адреса /ru/en/ перенаправляются, см. src/legacy-redirects.njk
     langSwitch: ["ru", "en"],
     defaultLang: "ru",
     showClock: false,      // на русском сайте без Испании и без часов

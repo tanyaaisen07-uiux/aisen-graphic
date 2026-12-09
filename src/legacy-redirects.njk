@@ -1,0 +1,20 @@
+---
+pagination:
+  data: legacyRedirects
+  size: 1
+  alias: r
+permalink: "{{ r.from }}index.html"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Aisen Studio</title>
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={{ r.to }}">
+  <link rel="canonical" href="{{ r.to }}">
+  <script>location.replace("{{ r.to | url }}" + location.hash);</script>
+</head>
+<body><a href="{{ r.to }}">Aisen Studio</a></body>
+</html>
