@@ -10,9 +10,10 @@
   - **основной** (`npm run build`): English + Español, часы Europe/Madrid, без CV;
   - **русский** (`npm run build:ru`, папка `_site_ru/`): без упоминания Испании и часов, с кнопкой резюме, свой порядок кейсов.
 - GitHub Pages, сборка и публикация через GitHub Actions (`.github/workflows/deploy.yml`)
-- Шрифты хранятся локально (`src/assets/fonts/`, подключение в `fonts.css`):
-  - логотип: AISEN в Cormorant SemiBold (заглавные, плотно), Studio в Great Vibes акцентным цветом (только латиница);
-  - заголовки: Source Serif 4; текст: Manrope; подписи и метки: IBM Plex Mono (latin + cyrillic)
+- Шрифты хранятся локально (`src/assets/fonts/`, подключение в `fonts.css`), Identity v1.0:
+  - Inter Tight (100-900) для заголовков, текста и меток; Source Serif 4 Italic только для акцентной фразы (заголовки разделов);
+  - latin, latin-ext, cyrillic, cyrillic-ext (казахские буквы);
+  - логотип: финальный SVG в кривых (монограмма AS + вордмарк), в шапке берёт цвет текста
 
 ## Структура
 
