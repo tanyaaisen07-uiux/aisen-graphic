@@ -367,7 +367,7 @@ $$("[data-ba]").forEach((ba) => {
   }));
   syncAccent();
   const meta = document.querySelector('meta[name="theme-color"]');
-  const syncTheme = () => { if (meta) meta.content = root.getAttribute("data-theme") === "dark" ? "#0C0D0E" : "#FFFFFF"; };
+  const syncTheme = () => { if (meta) meta.content = root.getAttribute("data-theme") === "dark" ? "#202020" : "#F5F0E9"; };
   const toggle = $("[data-theme-toggle]");
   if (toggle) toggle.addEventListener("click", () => {
     const dark = root.getAttribute("data-theme") === "dark";

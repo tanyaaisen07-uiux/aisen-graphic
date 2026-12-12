@@ -800,3 +800,56 @@ body, .site-header, .section--dark, .contact-band, .site-footer { transition: ba
 :root[data-theme="dark"] .btn--dark { background: var(--paper); color: var(--graphite); box-shadow: inset 0 0 0 1px var(--color-rule-soft); }
 :root[data-theme="dark"] .btn--dark .btn__icon { background: var(--graphite); color: var(--milk); }
 :root[data-theme="dark"] .btn--dark:hover { background: var(--accent-fill); color: var(--on-accent); box-shadow: none; }
+
+/* ==========================================================================
+   Identity v1.0 (брендбук Aisen Studio v3, 12.12.2026)
+   Bold Editorial × Swiss Modern: Inter Tight 800-900 в заголовках,
+   Source Serif 4 Italic в акцентной фразе, Burgundy один акцент, 4/8 px, без теней.
+   ========================================================================== */
+
+/* Логотип: финальный SVG (монограмма AS + вордмарк), цвет от текста */
+.logo { top: calc((var(--header-h) - 1.75rem) / 2); gap: 0; }
+.logo__svg { display: block; height: 1.75rem; width: auto; }
+.site-header__logo-slot { width: 11.25rem; height: 1.75rem; }
+.site-header { border-bottom: 1.5px solid transparent; }
+.site-header.is-scrolled { border-bottom-color: var(--color-ink); }
+
+/* Метки и навигация: Inter Tight заглавными */
+.site-nav__link, .lang-switch, .menu-toggle, .site-footer { font-weight: 500; letter-spacing: 0.08em; }
+.site-nav__link[aria-current="page"]::before { content: none; }
+@media (max-width: 860px) { .site-nav__link { font-weight: 800; letter-spacing: 0.005em; } }
+.drop { display: none; }
+
+/* Крупные заголовки: Inter Tight, без зажатого трекинга */
+.hero__title { font-weight: 900; line-height: 0.95; letter-spacing: 0.005em; }
+.page-head__title, .case__title, .contact-band__title, .case-next__title, .notfound__code { font-weight: 900; letter-spacing: 0.005em; }
+.elist__title, .gallery__title, .expertise__title, .card__title, .work-card__title, .services__title, .cap__label { font-weight: 800; letter-spacing: 0.005em; }
+.elist__title { letter-spacing: 0.005em; }
+.step__title, .decision__title { font-weight: 700; }
+.clock__time { font-weight: 800; }
+
+/* Заголовки разделов: редакционная фраза Source Serif 4 Italic */
+.section__title { font-family: var(--font-accent); font-style: italic; font-weight: 400; letter-spacing: 0; }
+
+/* Лиды и тезисы: Inter Tight 500 (раньше набирались серифом) */
+.expertise__lead, .studio__statement, .page-head__lead, .case__lead, .case__statement, .contact-page__list a {
+  font-family: var(--font-body); font-weight: 500; letter-spacing: 0;
+}
+.pill-word { font-family: var(--font-body); font-weight: 600; }
+
+/* Формы: кнопки и поля 4 px, карточки 8 px, без теней */
+.btn { border-radius: var(--radius-sm); }
+.btn__icon { border-radius: 2px; }
+.btn--outline { border-width: 1.5px; }
+.ba-wrap--browser { box-shadow: none; }
+.section--dark { border-radius: var(--radius-md); }
+.contact-band { border-radius: var(--radius-md) var(--radius-md) 0 0; }
+.case-next__visual img { border-radius: var(--radius-sm); }
+.flash { background: #202020; }
+.mini-app { border-radius: var(--radius-md); }
+.mini-table, .mini-empty { border-radius: var(--radius-sm); }
+
+/* Поля формы: рамка 1.5 px, фокус Dusty Blue */
+.field__input { border: 1.5px solid var(--line); }
+.field__input:focus { border-color: var(--color-focus); box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-focus); }
+:focus-visible { outline-color: var(--color-focus); }
