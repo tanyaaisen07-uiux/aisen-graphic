@@ -77,7 +77,8 @@ eleventyComputed:
     <div class="services">
       {%- for g in t.services.groups %}
       <div class="services__group">
-        <h3 class="services__title"><span class="mono mono--plain accent">0{{ loop.index }}</span> {{ g.title }}</h3>
+        <span class="services__num mono mono--plain" aria-hidden="true">0{{ loop.index }}</span>
+        <h3 class="services__title">{{ g.title }}</h3>
         <ul class="services__items" role="list">
           {%- for it in g.items %}<li>{{ it }}</li>{% endfor %}
         </ul>
