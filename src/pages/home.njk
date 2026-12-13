@@ -54,7 +54,7 @@ eleventyComputed:
     {%- for item in cases %}
     {%- set href = (home + "work/" + item.slug + "/") if item.hasCase else item.live %}
     {%- set kind %}{% if item.listType %}{{ item.listType[lang] }}{% else %}{% for c in (item.metaKeys or item.categories) %}{{ t.catMeta[c] }}{% if not loop.last %} · {% endif %}{% endfor %}{% endif %}{% endset %}
-    <li class="work-card">
+    <li class="work-card reveal" style="--d: {{ loop.index0 % 2 }}">
       <a class="work-card__link" href="{{ href }}"{% if not item.hasCase %} target="_blank" rel="noopener"{% endif %}
          data-track="{{ 'project_open' if item.hasCase else 'live_demo_open' }}" data-track-label="{{ item.slug }}">
         <div class="work-card__media" style="view-transition-name: cover-{{ item.slug }}">
@@ -62,7 +62,7 @@ eleventyComputed:
         </div>
         <div class="work-card__body">
           <h3 class="work-card__title">{{ item.title }}</h3>
-          <p class="work-card__meta mono mono--plain soft"><span>{{ kind }}</span><span>{{ item.year }}</span></p>
+          <p class="work-card__meta mono mono--plain soft"><span>{{ kind }}</span><span class="work-card__year">{{ item.year }}</span><span class="work-card__view" aria-hidden="true">{{ t.links.viewProject }} ↗</span></p>
         </div>
       </a>
     </li>
