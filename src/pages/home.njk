@@ -50,19 +50,29 @@ eleventyComputed:
   <header class="section__head">
     <h2 class="section__title" id="work-title">{{ t.home.workTitle }}</h2>
   </header>
-  <ul class="works" role="list">
+  {#- Редакционная композиция: у каждого проекта свой масштаб, без механического чередования -#}
+  {%- set lay = { "kun": "featured", "lumia": "pair-wide", "jewelry-visuals": "pair-tall", "marketplace-visuals": "editorial", "art-cook": "pair-wide-r", "design-smile": "pair-tall-l" } -%}
+  {%- set homeCover = { "kun": "/assets/img/kun/kun-flatlay.webp", "jewelry-visuals": "/assets/img/jewelry/topaz-after.webp", "marketplace-visuals": "/assets/img/marketplace/sola-main.webp" } -%}
+  {%- set homePos = { "kun": "50% 20%", "design-smile": "64% 50%" } -%}
+  <ul class="works works--editorial" role="list">
     {%- for item in cases %}
     {%- set href = (home + "work/" + item.slug + "/") if item.hasCase else item.live %}
     {%- set kind %}{% if item.listType %}{{ item.listType[lang] }}{% else %}{% for c in (item.metaKeys or item.categories) %}{{ t.catMeta[c] }}{% if not loop.last %} · {% endif %}{% endfor %}{% endif %}{% endset %}
-    <li class="work-card reveal" style="--d: {{ loop.index0 % 2 }}">
+    {%- set mode = lay[item.slug] or "pair-wide" %}
+    {%- set rich = mode == "featured" or mode == "editorial" %}
+    <li class="work-card work-card--{{ mode }} reveal">
       <a class="work-card__link" href="{{ href }}"{% if not item.hasCase %} target="_blank" rel="noopener"{% endif %}
          data-track="{{ 'project_open' if item.hasCase else 'live_demo_open' }}" data-track-label="{{ item.slug }}">
         <div class="work-card__media" style="view-transition-name: cover-{{ item.slug }}">
-          <img src="{{ item.cover }}" alt="{{ item.title }}" loading="{{ 'eager' if loop.index <= 2 else 'lazy' }}" decoding="async" width="1600" height="1000" style="object-position: {{ item.coverPos }}">
+          <img src="{{ homeCover[item.slug] or item.cover }}" alt="{{ item.title }}" loading="{{ 'eager' if loop.index <= 1 else 'lazy' }}" decoding="async" width="1600" height="1000" style="object-position: {{ homePos[item.slug] or item.coverPos }}">
         </div>
         <div class="work-card__body">
+          {%- if mode == "editorial" %}<p class="work-card__kicker mono mono--plain">{{ "Editorial" if lang == "en" else ("Редакционный проект" if lang == "ru" else "Proyecto editorial") }}</p>{% endif %}
           <h3 class="work-card__title">{{ item.title }}</h3>
-          <p class="work-card__meta mono mono--plain soft"><span>{{ kind }}</span><span class="work-card__year">{{ item.year }}</span><span class="work-card__view" aria-hidden="true">{{ t.links.viewProject }} ↗</span></p>
+          <div class="work-card__aside">
+            {%- if rich and item.summary and item.summary[lang] %}<p class="work-card__summary">{{ item.summary[lang] }}</p>{% endif %}
+            <p class="work-card__meta mono mono--plain"><span>{{ kind }}</span><span class="work-card__year">{{ item.year }}</span><span class="work-card__view" aria-hidden="true">{{ t.links.viewProject }} ↗</span></p>
+          </div>
         </div>
       </a>
     </li>

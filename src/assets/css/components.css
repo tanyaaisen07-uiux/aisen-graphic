@@ -959,18 +959,6 @@ a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover, .theme-
 .js .page-home .hero__line-inner.accent { animation-delay: calc(1250ms + var(--i) * 130ms), 1.6s; }
 .js .page-home .hero__bottom, .js .page-home .hero__label { animation-delay: 1.8s; }
 
-/* Work: редакционный ритм. Широкая карточка, затем две рядом, и снова */
-@media (min-width: 721px) {
-  .works .work-card:nth-child(3n+1) { grid-column: 1 / -1; }
-  .works .work-card:nth-child(3n+1) .work-card__media { aspect-ratio: 2 / 1; }
-  .works .work-card:nth-child(3n+1) .work-card__title { font-size: clamp(2rem, 1.5rem + 1.8vw, 3.25rem); }
-  .works .work-card:nth-child(3n+1) .work-card__body { flex-direction: row; align-items: baseline; justify-content: space-between; gap: var(--space-6); }
-  .works .work-card:nth-child(3n+1) .work-card__meta { flex: 0 0 auto; min-width: 22rem; }
-  .js .works .work-card.reveal:nth-child(3n+1) { transition-delay: 0ms; }
-  .js .works .work-card.reveal:nth-child(3n+3) { transition-delay: 120ms; }
-  .js .works .work-card.reveal:nth-child(3n+2) { transition-delay: 0ms; }
-}
-
 /* Services: крупные названия на всю ширину, тонкие разделители, мягкая реакция на наведение */
 .services { display: block; margin-top: var(--space-7); border-bottom: 1px solid var(--color-rule-dark); }
 .services__group { display: grid; grid-template-columns: 4rem minmax(0, 1fr) minmax(0, 27rem); align-items: center; gap: var(--space-5) var(--space-6);
@@ -990,3 +978,48 @@ a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover, .theme-
 
 /* Слоган не выглядывает из-под маски до своего появления */
 .js .page-home .hero__line-inner { transform: translateY(135%); }
+
+/* ==========================================================================
+   Work на главной: редакционная композиция (Featured, пара разного масштаба, Editorial, пара зеркально)
+   ========================================================================== */
+.works--editorial .work-card__title { font-size: clamp(1.9rem, 1.4rem + 1.4vw, 2.75rem); }
+.works--editorial .work-card__meta { color: var(--color-ink-soft); font-size: 0.78rem; letter-spacing: 0.06em; }
+.works--editorial .work-card__aside { display: flex; flex-direction: column; gap: var(--space-3); }
+.work-card__summary { font-size: clamp(1rem, 0.95rem + 0.25vw, 1.15rem); line-height: 1.5; color: var(--color-ink); max-width: 34rem; }
+.work-card__kicker { font-size: var(--fs-label); letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent); }
+.works--editorial .work-card--featured .work-card__title,
+.works--editorial .work-card--editorial .work-card__title { font-size: clamp(2.5rem, 1.6rem + 3.2vw, 4.75rem); line-height: 0.98; }
+
+@media (min-width: 861px) {
+  .works--editorial { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 var(--space-6); row-gap: 8rem; grid-auto-flow: row dense; }
+  .works--editorial .work-card { grid-column: span 6; }
+
+  /* 01 Featured: на всю ширину, ниже по высоте, концепция справа от названия */
+  .work-card--featured { grid-column: 1 / -1 !important; }
+  .work-card--featured .work-card__media { aspect-ratio: 16 / 7; }
+  .work-card--featured .work-card__body { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-6); align-items: start; padding-top: var(--space-2); }
+  .work-card--featured .work-card__title { grid-column: 1 / span 6; }
+  .work-card--featured .work-card__aside { grid-column: 8 / -1; padding-top: 0.6rem; }
+
+  /* Пара разного масштаба: широкая горизонтальная + узкая вертикальная со смещением вниз */
+  .work-card--pair-wide { grid-column: 1 / span 7 !important; }
+  .work-card--pair-tall { grid-column: 9 / -1 !important; margin-top: var(--space-9); }
+  .work-card--pair-tall .work-card__media, .work-card--pair-tall-l .work-card__media { aspect-ratio: 4 / 5; }
+  /* Зеркально в конце страницы */
+  .work-card--pair-tall-l { grid-column: 1 / span 4 !important; margin-top: var(--space-9); }
+  .work-card--pair-wide-r { grid-column: 6 / -1 !important; }
+
+  /* 04 Editorial: один главный визуал и текст рядом, как разворот журнала */
+  .work-card--editorial { grid-column: 1 / -1 !important; }
+  .work-card--editorial .work-card__link { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-6); align-items: center; }
+  .work-card--editorial .work-card__body { grid-column: 1 / span 5; grid-row: 1; gap: var(--space-4); }
+  .work-card--editorial .work-card__media { grid-column: 7 / span 5; grid-row: 1; aspect-ratio: 3 / 4; }
+  .work-card--editorial .work-card__aside { margin-top: var(--space-3); }
+
+  .js .work-card--pair-tall.reveal, .js .work-card--pair-wide-r.reveal { transition-delay: 120ms; }
+}
+@media (max-width: 860px) {
+  .works--editorial { grid-template-columns: 1fr; gap: var(--space-8); }
+  .work-card--editorial .work-card__media { aspect-ratio: 4 / 5; }
+  .work-card--editorial .work-card__body { order: 2; }
+}
