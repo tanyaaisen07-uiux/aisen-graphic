@@ -1023,3 +1023,8 @@ a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover, .theme-
   .work-card--editorial .work-card__media { aspect-ratio: 4 / 5; }
   .work-card--editorial .work-card__body { order: 2; }
 }
+
+/* Фокус клавиатуры на карточках: тонкое кольцо Dusty Blue, фото раскрывается как при наведении */
+.works--editorial .work-card__link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 8px; border-radius: var(--radius-md); }
+.works--editorial .work-card__link:focus-visible .work-card__title { color: var(--color-accent); }
+.works--editorial .work-card__link:focus-visible .work-card__media img { transform: scale(1.05); }
