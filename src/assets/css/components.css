@@ -914,3 +914,29 @@ a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover { color:
 .work-card__link:hover .work-card__year, .work-card__link:focus-visible .work-card__year { opacity: 0; }
 @media (hover: none) { .work-card__view { display: none; } }
 @media (prefers-reduced-motion: reduce) { .work-card__title, .work-card__view, .work-card__media::after { transition: none; } }
+
+/* ==========================================================================
+   Refinement v1.1 · правило акцентов
+   Burgundy — характер бренда (наведение на названия, акцентные строки, номера).
+   Dusty Blue — цифровая функциональность: тонкие линии, индикаторы, фокус, курсор.
+   Фотографии — главный объект: увеличение кадра и мягкое раскрытие.
+   ========================================================================== */
+a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover, .theme-toggle:hover { color: var(--color-accent); }
+.work-card__link:hover .work-card__title, .card__link:hover .card__title { color: var(--color-accent); }
+.elist__row:hover, .elist__item.is-active .elist__title { color: var(--color-accent); }
+.elist__item.is-active .elist__num, .elist__view, .elist__go, .elist__item.is-open .elist__num { color: var(--color-accent); }
+.work-card__view { color: var(--color-accent); }
+.tool:hover { background: transparent; border-color: var(--color-accent); color: var(--color-accent); }
+:root[data-theme="dark"] .tool:hover { color: var(--color-accent); }
+.filter:hover, .chip:hover { border-color: var(--color-ink); }
+/* Тонкая линия Dusty Blue под фотографией при наведении */
+.work-card__media::after { height: 2px; }
+/* Мягкое раскрытие фото при наведении */
+.work-card__media img { transition: transform 0.9s var(--ease-out), filter 0.6s var(--ease-out); }
+.work-card__link:not(:hover) .work-card__media img { filter: saturate(0.92); }
+/* Курсор: системный остаётся, рядом тонкое кольцо Dusty Blue без смешивания цветов */
+@media (pointer: fine) {
+  .has-cursor, .has-cursor * { cursor: auto !important; }
+  .has-cursor a, .has-cursor button, .has-cursor [role=button], .has-cursor .ba { cursor: pointer !important; }
+  .has-cursor .cursor-dot { background: transparent; mix-blend-mode: normal; border: 1.5px solid var(--blue); }
+}
