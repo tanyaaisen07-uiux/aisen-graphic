@@ -853,3 +853,64 @@ body, .site-header, .section--dark, .contact-band, .site-footer { transition: ba
 .field__input { border: 1.5px solid var(--line); }
 .field__input:focus { border-color: var(--color-focus); box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-focus); }
 :focus-visible { outline-color: var(--color-focus); }
+
+/* ==========================================================================
+   Website refinement v1.1: живость прежнего сайта в Identity v1.0
+   ========================================================================== */
+
+/* Театральное появление логотипа (главная): монограмма проявляется, AISEN выезжает по буквам,
+   STUDIO прописывается слева направо синхронно с заливкой акцентной строки заголовка */
+.logo__svg path { transform-box: fill-box; }
+.js .page-home .logo__ch { transform: translateY(115%); animation: letter-up 1.2s cubic-bezier(0.87, 0, 0.13, 1) forwards; animation-delay: calc(150ms + var(--i) * 90ms); }
+/* STUDIO: буквы раскрываются по очереди слева направо, как движение пера */
+.js .page-home .logo__studio path { clip-path: inset(-10% 100% -10% 0); animation: studio-on 0.55s cubic-bezier(0.65, 0, 0.35, 1) forwards; }
+.js .page-home .logo__studio path:nth-child(1) { animation-delay: 1050ms; }
+.js .page-home .logo__studio path:nth-child(2) { animation-delay: 1160ms; }
+.js .page-home .logo__studio path:nth-child(3) { animation-delay: 1270ms; }
+.js .page-home .logo__studio path:nth-child(4) { animation-delay: 1380ms; }
+.js .page-home .logo__studio path:nth-child(5) { animation-delay: 1490ms; }
+.js .page-home .logo__studio path:nth-child(6) { animation-delay: 1600ms; }
+/* Монограмма AS проявляется последней */
+.js .page-home .logo__m { opacity: 0; animation: mono-in 0.9s var(--ease-out) 1.75s forwards; }
+@keyframes mono-in { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
+@keyframes studio-on { to { clip-path: inset(-10% -2% -10% 0); } }
+.logo__m { transform-box: fill-box; transform-origin: 50% 50%; }
+@media (prefers-reduced-motion: reduce) {
+  .js .page-home .logo__ch, .js .page-home .logo__m, .js .page-home .logo__studio path { transform: none; opacity: 1; clip-path: none; animation: none; }
+}
+
+/* Список проектов: крупные названия Inter Tight 700, номер и «View project» в Burgundy */
+.elist__title { font-weight: 700; letter-spacing: 0.005em; }
+.section__count { font-family: var(--font-body); font-style: normal; }
+
+/* Dusty Blue: интерактив (наведение на ссылки, метки, фильтры, инструменты) */
+a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover { color: var(--blue); }
+.site-nav__link[aria-current="page"] { color: var(--color-accent); }
+.theme-toggle:hover { color: var(--blue); }
+.filter:hover { border-color: var(--blue); }
+.tool:hover { background: var(--blue); border-color: var(--blue); color: #F5F0E9; }
+:root[data-theme="dark"] .tool:hover { color: #202020; }
+.chip:hover { border-color: var(--blue); }
+.work-card__link:hover .work-card__title, .card__link:hover .card__title { color: var(--blue); }
+
+/* Тёмные блоки: акцент только светлыми оттенками (Burgundy на Graphite не читается) */
+.contact-band a:hover { color: var(--terracotta-light); }
+.page-home .site-footer .lang-switch .is-active { color: var(--terracotta-light); }
+.section--dark a:hover { color: #AAB7D0; }
+.elist__item.is-active .elist__num, .elist__view, .elist__go, .elist__item.is-open .elist__num { color: var(--blue); }
+
+/* Крупные карточки на главной: плавный вход, увеличение кадра, Dusty Blue в наведении */
+.js .work-card.reveal { transition-delay: calc(var(--d, 0) * 120ms); }
+.work-card__media { position: relative; }
+.work-card__media::after { content: ""; position: absolute; inset: auto 0 0 0; height: 3px; background: var(--blue); transform: scaleX(0); transform-origin: 0 50%; transition: transform 0.6s var(--ease-out); }
+.work-card__link:hover .work-card__media::after, .work-card__link:focus-visible .work-card__media::after { transform: none; }
+.work-card__link:hover .work-card__media img, .work-card__link:focus-visible .work-card__media img { transform: scale(1.05); }
+.work-card__title { transition: color var(--dur-fast), transform 0.5s var(--ease-out); }
+.work-card__link:hover .work-card__title { transform: translateX(0.5rem); }
+.work-card__meta { position: relative; }
+.work-card__view { position: absolute; right: 0; top: 0; color: var(--blue); opacity: 0; transform: translateY(6px); transition: opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out); }
+.work-card__year { transition: opacity 0.3s var(--ease-out); }
+.work-card__link:hover .work-card__view, .work-card__link:focus-visible .work-card__view { opacity: 1; transform: none; }
+.work-card__link:hover .work-card__year, .work-card__link:focus-visible .work-card__year { opacity: 0; }
+@media (hover: none) { .work-card__view { display: none; } }
+@media (prefers-reduced-motion: reduce) { .work-card__title, .work-card__view, .work-card__media::after { transition: none; } }
