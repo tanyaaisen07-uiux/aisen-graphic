@@ -1,11 +1,11 @@
-// Курсор-круг: только для мыши (pointer: fine). На ссылках и крупных заголовках вырастает.
+// Деликатный курсор Dusty Blue: тонкое кольцо рядом с обычным курсором (только мышь). На ссылках чуть вырастает.
 (() => {
   const gsap = window.gsap;
   if (!gsap || !window.matchMedia("(pointer: fine)").matches) return;
 
-  const BASE = 24;        // обычный размер, px
-  const LINK = 200;       // на ссылках и кнопках
-  const HEADING = 300;    // на крупных заголовках
+  const BASE = 14;        // обычный размер, px
+  const LINK = 40;        // на ссылках и кнопках
+  const HEADING = 14;     // заголовки: без увеличения
 
   const dot = document.createElement("div");
   dot.className = "cursor-dot";
@@ -35,5 +35,5 @@
   // Сначала заголовки, потом ссылки: ссылка внутри заголовка получает свой размер последним.
   bind("h1, h2, .display, .hero__title", HEADING);
   bind("a, button, [role=button], .ba, summary, label", LINK);
-  bind("[data-cursor-size]", BASE); // строки списка проектов: круг остаётся маленьким, рядом плывёт превью
+  bind("[data-cursor-size], .work-card__link", BASE); // проекты: кольцо остаётся маленьким, главное — фотография // строки списка проектов: круг остаётся маленьким, рядом плывёт превью
 })();
