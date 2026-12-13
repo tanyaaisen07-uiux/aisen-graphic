@@ -53,6 +53,7 @@ eleventyComputed:
   {#- Редакционная композиция: у каждого проекта свой масштаб, без механического чередования -#}
   {%- set lay = { "kun": "featured", "lumia": "pair-wide", "jewelry-visuals": "pair-tall", "marketplace-visuals": "editorial", "art-cook": "pair-wide-r", "design-smile": "pair-tall-l" } -%}
   {%- set homeCover = { "kun": "/assets/img/kun/kun-flatlay.webp", "jewelry-visuals": "/assets/img/jewelry/topaz-after.webp", "marketplace-visuals": "/assets/img/marketplace/sola-main.webp" } -%}
+  {%- set homeSummary = { "marketplace-visuals": { "en": "SOLA: a conceptual product visual project for marketplace platforms.", "ru": "SOLA: концептуальный проект визуального оформления товаров для маркетплейсов.", "es": "SOLA: proyecto conceptual de visuales de producto para marketplaces." } } -%}
   {%- set homePos = { "kun": "50% 20%", "design-smile": "64% 50%" } -%}
   <ul class="works works--editorial" role="list">
     {%- for item in cases %}
@@ -70,7 +71,7 @@ eleventyComputed:
           {%- if mode == "editorial" %}<p class="work-card__kicker mono mono--plain">{{ "Editorial" if lang == "en" else ("Редакционный проект" if lang == "ru" else "Proyecto editorial") }}</p>{% endif %}
           <h3 class="work-card__title">{{ item.title }}</h3>
           <div class="work-card__aside">
-            {%- if rich and item.summary and item.summary[lang] %}<p class="work-card__summary">{{ item.summary[lang] }}</p>{% endif %}
+            {%- set sum = (homeSummary[item.slug][lang] if homeSummary[item.slug] else (item.summary[lang] if item.summary else "")) %}{%- if rich and sum %}<p class="work-card__summary">{{ sum }}</p>{% endif %}
             <p class="work-card__meta mono mono--plain"><span>{{ kind }}</span><span class="work-card__year">{{ item.year }}</span><span class="work-card__view" aria-hidden="true">{{ t.links.viewProject }} ↗</span></p>
           </div>
         </div>
