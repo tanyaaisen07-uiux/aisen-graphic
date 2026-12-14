@@ -1035,3 +1035,27 @@ a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover, .theme-
   .hero__title { font-size: calc(min(var(--fs-hero), 6.9vw, 6.25rem) * 0.94); }
   .hero__role { max-width: 48ch; }
 }
+
+/* ---------- Первый экран: кнопка под пояснением, вертикальные отступы чуть плотнее ---------- */
+.hero__main { align-items: flex-start; }
+.hero__cta { margin-top: var(--space-1); }
+.hero__cta .btn__icon { width: 2.25rem; height: 2.25rem; }
+.hero__cta:hover .btn__icon svg { transform: translateY(3px); } /* стрелка вниз: мягкий сдвиг вместо поворота */
+@media (min-width: 861px) {
+  .hero { padding-top: var(--space-7); }
+  .hero__label { margin-bottom: var(--space-6); }
+  .hero__bottom { margin-top: var(--space-7); }
+}
+
+/* ---------- Переключатели языка и темы: больше невидимая зона нажатия, сами надписи прежнего размера ---------- */
+.lang-switch { gap: 1.25rem; }
+.lang-switch--inline { gap: var(--space-3); }
+.lang-switch a, .lang-switch .is-active { position: relative; display: inline-block; }
+.lang-switch a::after { content: ""; position: absolute; inset: -12px -10px; } /* зона около 44 × 40 px */
+.lang-switch .is-active { border-bottom-width: 1.5px; padding-bottom: 1px; }
+.theme-ctl { margin-left: 0.25rem; }
+.theme-toggle { width: 44px; height: 44px; margin: -6px -10px -6px 0; }
+@media (max-width: 860px) {
+  .site-nav .lang-switch { gap: 1.5rem; }
+  .theme-toggle { margin: 0; }
+}
