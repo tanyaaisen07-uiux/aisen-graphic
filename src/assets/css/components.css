@@ -1033,3 +1033,15 @@ a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover, .theme-
 .work-card__extra { display: inline-block; margin-top: var(--space-3); font-size: 0.78rem; letter-spacing: 0.06em; color: var(--color-ink-soft); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color 0.3s var(--ease-out); }
 .work-card__extra:hover { color: var(--color-accent); }
 .work-card__extra:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; border-radius: var(--radius-sm, 4px); }
+
+/* Без нумерации 01, 02, 03: колонки под номер убраны */
+.elist__row { grid-template-columns: minmax(0, 1fr) minmax(9rem, 15rem) 4rem; }
+@media (max-width: 720px) {
+  .elist__row { grid-template-columns: minmax(0, 1fr) auto; }
+  .elist__meta { grid-column: 1; grid-row: 2; }
+  .elist__year { grid-column: 2; grid-row: 1; }
+}
+.services__group { grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); }
+@media (max-width: 860px) { .services__group { grid-template-columns: 1fr; } .services__items { grid-column: auto; } }
+.tools__row { grid-template-columns: 16rem minmax(0, 1fr); }
+@media (max-width: 860px) { .tools__row { grid-template-columns: 1fr; } }
