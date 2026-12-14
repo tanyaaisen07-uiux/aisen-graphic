@@ -35,12 +35,11 @@ eleventyComputed:
   <div class="hero__bottom">
     <div class="hero__main">
       <p class="hero__role">{{ copy.intro or t.home.intro }}</p>
-      <p class="hero__byline mono mono--plain soft">{{ t.home.byline }}</p>
-    </div>
-    <div class="hero__side">
-      <a class="btn btn--dark" href="#work" data-track="cta_click" data-track-label="hero_selected_work">{{ t.home.toWork }}
-        <span class="btn__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v12M3 9l5 5 5-5"/></svg></span>
+      {#- Кнопка сразу после пояснения: продолжение сообщения, а не отдельный элемент справа -#}
+      <a class="btn btn--dark hero__cta" href="#work" data-track="cta_click" data-track-label="hero_selected_work">{{ t.home.toWork }}
+        <span class="btn__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2.5v11M4.5 10l3.5 3.5 3.5-3.5"/></svg></span>
       </a>
+      <p class="hero__byline mono mono--plain soft">{{ t.home.byline }}</p>
     </div>
   </div>
 </section>
@@ -51,10 +50,10 @@ eleventyComputed:
     <h2 class="section__title" id="work-title">{{ t.home.workTitle }}</h2>
   </header>
   {#- Редакционная композиция: у каждого проекта свой масштаб, без механического чередования -#}
-  {%- set lay = { "kun": "featured", "lumia": "pair-wide", "jewelry-visuals": "pair-tall", "marketplace-visuals": "editorial", "art-cook": "pair-wide-r", "design-smile": "pair-tall-l" } -%}
+  {%- set lay = { "kun": "featured", "lumia": "pair-wide", "jewelry-visuals": "pair-tall", "marketplace-visuals": "editorial", "art-cook": "pair-wide-r", "raum-form": "pair-tall-l" } -%}
   {%- set homeCover = { "kun": "/assets/img/kun/kun-flatlay.webp", "jewelry-visuals": "/assets/img/jewelry/topaz-after.webp", "marketplace-visuals": "/assets/img/marketplace/sola-main.webp" } -%}
   {%- set homeSummary = { "marketplace-visuals": { "en": "SOLA: a conceptual product visual project for marketplace platforms.", "ru": "SOLA: концептуальный проект визуального оформления товаров для маркетплейсов.", "es": "SOLA: proyecto conceptual de visuales de producto para marketplaces." } } -%}
-  {%- set homePos = { "kun": "50% 20%", "design-smile": "64% 50%" } -%}
+  {%- set homePos = { "kun": "50% 20%" } -%}
   <ul class="works works--editorial" role="list">
     {%- for item in cases %}
     {%- set href = (home + "work/" + item.slug + "/") if item.hasCase else item.live %}

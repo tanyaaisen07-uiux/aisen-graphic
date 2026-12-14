@@ -69,14 +69,14 @@ export default {
     }
   },
   graphic: {
-    cases: ["kun", "lumia", "jewelry-visuals", "marketplace-visuals", "art-cook", "design-smile"],
+    cases: ["kun", "lumia", "jewelry-visuals", "marketplace-visuals", "art-cook", "raum-form"],
     tab: "visual",
     tabs: ["visual", "brand"],
     caps: [0, 5, 6],
     copy: {
       en: {
         role: "Graphic Designer",
-        intro: "Brand identity, packaging and commercial graphics for brands and e-commerce."
+        intro: "I help new and established brands build a coherent visual system: from identity and packaging to marketplace graphics and advertising materials."
       },
       es: {
         role: "Diseñadora gráfica",
@@ -84,7 +84,7 @@ export default {
       },
       ru: {
         role: "Графический дизайнер",
-        intro: "Айдентика, упаковка и коммерческая графика для брендов и e-commerce."
+        intro: "Помогаю новым и действующим брендам создавать цельную визуальную систему: от айдентики и упаковки до графики для маркетплейсов и рекламных материалов."
       }
     }
   }

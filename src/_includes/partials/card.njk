@@ -1,6 +1,6 @@
 {#- Карточка проекта. Ожидает: item, lang, t. Кейс открывается на сайте, остальные ведут на живой сайт или Behance. -#}
 {%- set href = ("/" + site.seg[lang] + "/work/" + item.slug + "/") if item.hasCase else item.live -%}
-{%- set cta = t.links.openCase if item.hasCase else (t.links.behance if item.liveKind == "behance" else t.links.site) -%}
+{%- set cta = t.links.openCase if item.hasCase else (t.links.behance if item.liveKind == "behance" else (t.links.demo if item.liveKind == "prototype" else t.links.site)) -%}
 <article class="card" data-card data-categories="{{ item.categories | join(' ') }}">
   <a class="card__link" href="{{ href }}"{% if not item.hasCase %} target="_blank" rel="noopener"{% endif %}
      data-track="{{ 'project_open' if item.hasCase else 'live_demo_open' }}" data-track-label="{{ item.slug }}">
