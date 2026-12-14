@@ -1028,3 +1028,10 @@ a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover, .theme-
 .works--editorial .work-card__link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 8px; border-radius: var(--radius-md); }
 .works--editorial .work-card__link:focus-visible .work-card__title { color: var(--color-accent); }
 .works--editorial .work-card__link:focus-visible .work-card__media img { transform: scale(1.05); }
+
+/* Заголовок «Айдентика и графика / для брендов и e-commerce»: на десктопе чуть меньше (×0.94), чтобы каждая строка
+   помещалась целиком, а пояснение шире, чтобы кнопка оставалась на первом экране */
+@media (min-width: 861px) {
+  .hero__title { font-size: calc(min(var(--fs-hero), 6.9vw, 6.25rem) * 0.94); }
+  .hero__role { max-width: 48ch; }
+}
