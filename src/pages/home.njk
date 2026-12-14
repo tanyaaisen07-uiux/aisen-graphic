@@ -51,10 +51,10 @@ eleventyComputed:
     <h2 class="section__title" id="work-title">{{ t.home.workTitle }}</h2>
   </header>
   {#- Редакционная композиция: у каждого проекта свой масштаб, без механического чередования -#}
-  {%- set lay = { "kun": "featured", "lumia": "pair-wide", "jewelry-visuals": "pair-tall", "marketplace-visuals": "editorial", "art-cook": "pair-wide-r", "design-smile": "pair-tall-l" } -%}
+  {%- set lay = { "kun": "featured", "lumia": "pair-wide", "jewelry-visuals": "pair-tall", "marketplace-visuals": "editorial", "art-cook": "pair-wide-r", "raum-form": "pair-tall-l" } -%}
   {%- set homeCover = { "kun": "/assets/img/kun/kun-flatlay.webp", "jewelry-visuals": "/assets/img/jewelry/topaz-after.webp", "marketplace-visuals": "/assets/img/marketplace/sola-main.webp" } -%}
   {%- set homeSummary = { "marketplace-visuals": { "en": "SOLA: a conceptual product visual project for marketplace platforms.", "ru": "SOLA: концептуальный проект визуального оформления товаров для маркетплейсов.", "es": "SOLA: proyecto conceptual de visuales de producto para marketplaces." } } -%}
-  {%- set homePos = { "kun": "50% 20%", "design-smile": "64% 50%" } -%}
+  {%- set homePos = { "kun": "50% 20%", "raum-form": "50% 0%" } -%}
   <ul class="works works--editorial" role="list">
     {%- for item in cases %}
     {%- set href = (home + "work/" + item.slug + "/") if item.hasCase else item.live %}
@@ -76,6 +76,9 @@ eleventyComputed:
           </div>
         </div>
       </a>
+      {%- if item.behance %}
+      <a class="work-card__extra mono mono--plain" href="{{ item.behance }}" target="_blank" rel="noopener" data-track="behance_open" data-track-label="{{ item.slug }}">{{ "Кейс на Behance" if lang == "ru" else ("Caso en Behance" if lang == "es" else "Case study on Behance") }} ↗</a>
+      {%- endif %}
     </li>
     {%- endfor %}
   </ul>

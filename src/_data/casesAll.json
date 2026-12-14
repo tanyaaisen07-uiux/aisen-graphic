@@ -1192,20 +1192,21 @@
     ]
   },
   {
-    "slug": "design-smile",
-    "title": "Design Smile",
+    "slug": "raum-form",
+    "title": "Raum & Form",
     "categories": [
-      "brand",
-      "web"
+      "web",
+      "uiux"
     ],
-    "year": 2021,
+    "year": 2026,
     "type": "concept",
     "nameChanged": false,
-    "hasCase": true,
-    "live": "https://www.behance.net/gallery/117576527/Design-Smile-Dental-Clinic-Website-UIUX",
-    "liveKind": "behance",
-    "cover": "/assets/img/covers/design-smile.webp",
-    "coverPos": "center",
+    "hasCase": false,
+    "live": "https://tanyaaisen07-uiux.github.io/raum-form/",
+    "liveKind": "prototype",
+    "behance": "https://www.behance.net/gallery/259323059/Raum-Form-Vintage-Furniture-Marketplace",
+    "cover": "/assets/img/covers/raum-form.webp",
+    "coverPos": "center top",
     "sites": [
       "main",
       "ru"
@@ -1215,116 +1216,19 @@
       "ru": 4
     },
     "summary": {
-      "en": "Dental clinic concept: logo, brand style, merch and a responsive website.",
-      "es": "Concepto de clínica dental: logotipo, estilo de marca, merchandising y web responsive.",
-      "ru": "Концепт стоматологической клиники: логотип, фирменный стиль, мерч и адаптивный сайт."
+      "en": "Concept marketplace for collectible furniture from 1950 to 1990: catalogue, product pages, reservation and checkout. Working prototype.",
+      "es": "Marketplace conceptual de mobiliario de coleccionista de 1950 a 1990: catálogo, fichas de producto, reserva y checkout. Prototipo funcional.",
+      "ru": "Концепт маркетплейса коллекционной мебели 1950–1990-х: каталог, карточки товаров, бронь и оформление заказа. Рабочий прототип."
     },
     "tagline": {
-      "en": "dental clinic",
-      "es": "clínica dental",
-      "ru": "стоматология"
+      "en": "furniture marketplace",
+      "es": "marketplace de mobiliario",
+      "ru": "маркетплейс мебели"
     },
-    "case": {
-      "ru": {
-        "label": "Кейс · Логотип · Сайт",
-        "platform": "Айдентика и сайт",
-        "role": "Логотип, фирменный стиль, UI/UX",
-        "lead": "Концепт клиники. Задача: чистый и дружелюбный образ, который вызывает доверие и приводит к записи на консультацию.",
-        "mediaLabel": "Сайт и фирменный стиль",
-        "mediaLead": "Главный экран, блок услуг и носители бренда.",
-        "decisions": [
-          {
-            "title": "Образ",
-            "text": "Спокойная бирюзовая палитра, крупная типографика и уверенная улыбка на главном экране говорят о заботе и профессионализме."
-          },
-          {
-            "title": "Сайт",
-            "text": "Заметные контакты и кнопка «Записаться на консультацию» ведут пользователя к главному действию. Макеты для десктопа и мобильных собраны в Figma."
-          },
-          {
-            "title": "Носители",
-            "text": "Логотип с зубом и улыбкой перенесён на футболку, бейдж, визитки и значки, чтобы знак работал вне экрана."
-          }
-        ]
-      },
-      "en": {
-        "label": "Case · Logo · Website",
-        "platform": "Identity and website",
-        "role": "Logo, brand style, UI/UX",
-        "lead": "A concept for a clinic. The goal: a clean, friendly look that builds trust and leads to a consultation booking.",
-        "mediaLabel": "Website and brand style",
-        "mediaLead": "The hero screen, the services block and brand applications.",
-        "decisions": [
-          {
-            "title": "The look",
-            "text": "A calm turquoise palette, large type and a confident smile on the first screen signal care and professionalism."
-          },
-          {
-            "title": "The website",
-            "text": "Visible contacts and a clear Book a consultation button lead users to the main action. Desktop and mobile layouts are built in Figma."
-          },
-          {
-            "title": "Applications",
-            "text": "The tooth-and-smile logo moves onto a t-shirt, a badge, business cards and buttons so the mark works off screen."
-          }
-        ]
-      },
-      "es": {
-        "label": "Caso · Logotipo · Web",
-        "platform": "Identidad y web",
-        "role": "Logotipo, estilo de marca, UI/UX",
-        "lead": "Un concepto de clínica. El objetivo: una imagen limpia y amable que genere confianza y lleve a reservar una consulta.",
-        "mediaLabel": "Web y estilo de marca",
-        "mediaLead": "La pantalla principal, el bloque de servicios y las aplicaciones de marca.",
-        "decisions": [
-          {
-            "title": "La imagen",
-            "text": "Una paleta turquesa tranquila, tipografía grande y una sonrisa segura en la primera pantalla transmiten cuidado y profesionalidad."
-          },
-          {
-            "title": "La web",
-            "text": "Contactos visibles y un botón claro de reservar consulta llevan al usuario a la acción principal. Los diseños de escritorio y móvil están en Figma."
-          },
-          {
-            "title": "Aplicaciones",
-            "text": "El logotipo de diente y sonrisa pasa a una camiseta, una acreditación, tarjetas y chapas para que el símbolo funcione fuera de la pantalla."
-          }
-        ]
-      }
-    },
-    "media": [
-      {
-        "src": "/assets/img/design-smile/ds-site.webp",
-        "ratio": "1500 / 996",
-        "caption": {
-          "ru": "Главный экран на десктопе",
-          "en": "Desktop hero screen",
-          "es": "Pantalla principal en escritorio"
-        }
-      },
-      {
-        "src": "/assets/img/design-smile/ds-services.webp",
-        "ratio": "1140 / 687",
-        "caption": {
-          "ru": "Блок рекомендованных услуг",
-          "en": "Recommended services block",
-          "es": "Bloque de servicios recomendados"
-        }
-      },
-      {
-        "src": "/assets/img/design-smile/ds-brand.webp",
-        "ratio": "1500 / 982",
-        "caption": {
-          "ru": "Мерч: футболка, бейдж, визитки, значки",
-          "en": "Merch: t-shirt, badge, cards, buttons",
-          "es": "Merchandising: camiseta, acreditación, tarjetas, chapas"
-        }
-      }
-    ],
     "listType": {
-      "ru": "Айдентика · Типографика",
-      "en": "Brand Identity · Typography",
-      "es": "Identidad de marca · Tipografía"
+      "en": "Concept Project · UI/UX",
+      "es": "Concept Project · UI/UX",
+      "ru": "Concept Project · UI/UX"
     }
   },
   {
