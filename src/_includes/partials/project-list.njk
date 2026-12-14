@@ -7,7 +7,6 @@
     <a class="elist__row" href="{{ href }}"{% if not item.hasCase %} target="_blank" rel="noopener"{% endif %}
        data-preview="{{ item.cover | url }}" data-preview-pos="{{ item.coverPos }}" data-cursor-size="24"
        data-track="{{ 'project_open' if item.hasCase else 'live_demo_open' }}" data-track-label="{{ item.slug }}">
-      <span class="elist__num mono mono--plain" aria-hidden="true"></span>
       <span class="elist__title">{{ item.title }}</span>
       <span class="elist__meta mono mono--plain">
         <span class="elist__cat">{{ kind }}</span>
