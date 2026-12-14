@@ -1028,3 +1028,8 @@ a:hover, .link-plain:hover, .lang-switch a:hover, .site-nav__link:hover, .theme-
 .works--editorial .work-card__link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 8px; border-radius: var(--radius-md); }
 .works--editorial .work-card__link:focus-visible .work-card__title { color: var(--color-accent); }
 .works--editorial .work-card__link:focus-visible .work-card__media img { transform: scale(1.05); }
+
+/* Дополнительная ссылка под карточкой (Behance для проектов-прототипов) */
+.work-card__extra { display: inline-block; margin-top: var(--space-3); font-size: 0.78rem; letter-spacing: 0.06em; color: var(--color-ink-soft); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color 0.3s var(--ease-out); }
+.work-card__extra:hover { color: var(--color-accent); }
+.work-card__extra:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; border-radius: var(--radius-sm, 4px); }

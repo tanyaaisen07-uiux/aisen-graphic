@@ -69,7 +69,7 @@ export default {
     }
   },
   graphic: {
-    cases: ["kun", "lumia", "jewelry-visuals", "marketplace-visuals", "art-cook", "design-smile"],
+    cases: ["kun", "lumia", "jewelry-visuals", "marketplace-visuals", "art-cook", "raum-form"],
     tab: "visual",
     tabs: ["visual", "brand"],
     caps: [0, 5, 6],
