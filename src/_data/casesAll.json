@@ -345,7 +345,7 @@
     "type": "client",
     "nameChanged": true,
     "hasCase": true,
-    "live": "https://lumia-web.netlify.app/",
+    "live": "https://taniaai.webflow.io/",
     "liveKind": "site",
     "cover": "/assets/img/lumia/storefront.webp",
     "coverPos": "center",
